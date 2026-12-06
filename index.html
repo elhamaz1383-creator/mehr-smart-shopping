@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مهر؛ دستیار هوشمند خرید جهیزیه، مقایسه محصولات و مدیریت بودجه">
+    <title>مهر | از مهر تا آغاز زندگی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="#home" class="brand">
+            <span class="brand-symbol" aria-hidden="true">مهر</span>
+            <span>
+                <strong>مهر</strong>
+                <small>از مهر تا آغاز زندگی</small>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#how-it-works">راهنمای خرید</a>
+            <a href="#budgetSection" id="cartLink">سبد خرید</a>
+        </nav>
+
+        <button type="button" class="button button-primary header-button" id="openAdvisor">
+            شروع مشاوره خرید
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <!-- <span class="eyebrow">مهر </span> -->
+
+                <div class="hero-brand-lockup">
+                    <span class="hero-brand-name">مهر |</span>
+                    <span class="hero-brand-slogan">دستیار هوشمند خرید جهیزیه </span>
+                </div>
+
+                <h1>
+                   از مهر
+                    <span>تا آغاز زندگی</span>
+                </h1>
+
+                <p>
+                    محصولات را مقایسه کن، انتخاب‌هایت را مدیریت کن
+                    و با توجه به بودجه‌ات بهترین تصمیم را بگیر.
+                </p>
+
+                <div class="hero-actions">
+                    <button type="button" class="button button-gold" id="startAdvisor">
+                        ساخت سبد خرید من
+                        <span>←</span>
+                    </button>
+
+                    <a href="#brand-values" class="button button-outline">
+                         آشنایی با مهر
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <span>✦</span>
+                    انتخاب آگاهانه، خرید اقتصادی
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-values" id="brand-values" aria-label="ارزش‌های برند مهر">
+            <div class="brand-values-heading">
+                <span class="section-label">OUR BRAND VALUES</span>
+                <h2>مهر؛ سه ارزش برای آغاز یک زندگی</h2>
+            </div>
+            <div class="brand-values-grid">
+                <article class="brand-value-card">
+                    <strong class="brand-value-letter">م</strong>
+                    <div>
+                        <h3>مشارکت</h3>
+                        <p>همراهی در تصمیم‌گیری و انتخاب آگاهانه</p>
+                    </div>
+                </article>
+                <article class="brand-value-card">
+                    <strong class="brand-value-letter">ه</strong>
+                    <div>
+                        <h3>همراهی</h3>
+                        <p>در کنار تو، از بررسی تا انتخاب محصولات</p>
+                    </div>
+                </article>
+                <article class="brand-value-card">
+                    <strong class="brand-value-letter">ر</strong>
+                    <div>
+                        <h3>رفاه</h3>
+                        <p>مدیریت هزینه‌ها برای خریدی اقتصادی‌تر</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="features-strip" id="how-it-works">
+            <article class="feature-box">
+                <span class="feature-icon">⚖</span>
+                <div>
+                    <h3>مقایسه هوشمند</h3>
+                    <p>بررسی قیمت، کیفیت و امکانات مدل‌ها</p>
+                </div>
+            </article>
+
+            <article class="feature-box">
+                <span class="feature-icon">◇</span>
+                <div>
+                    <h3>انتخاب متناسب با نیاز</h3>
+                    <p>جست‌وجو بر اساس برند یا محدوده قیمت</p>
+                </div>
+            </article>
+
+            <article class="feature-box">
+                <span class="feature-icon">₮</span>
+                <div>
+                    <h3>مدیریت بودجه</h3>
+                    <p>کنترل هزینه‌ها در تمام مراحل خرید</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">PRODUCT COLLECTION</span>
+                    <h2>انتخابی برای خانه جدیدت</h2>
+                    <p>محصولات را جست‌وجو کن و مشخصات هر مدل را ببین.</p>
+                </div>
+                <span class="heading-decoration">✦</span>
+            </div>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input type="search" id="searchInput"
+                    placeholder="جست‌وجوی نام محصول، برند یا مدل..."
+                    aria-label="جست‌وجوی محصولات">
+            </div>
+
+            <div id="productList" class="product-grid">
+                <p class="loading-message">در حال دریافت اطلاعات محصولات...</p>
+            </div>
+        </section>
+
+        <section class="comparison-section page-section" id="comparisonSection" hidden>
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SMART COMPARISON</span>
+                    <h2>مقایسه و انتخاب محصولات</h2>
+                    <p>مدل‌ها را کنار هم ببین و برای هر دسته، محصول دلخواهت را انتخاب کن.</p>
+                </div>
+            </div>
+
+            <div class="demo-notice">
+                <span>ⓘ</span>
+                قیمت‌ها و امتیازهای این نسخه نمونه آزمایشی هستند.
+            </div>
+
+            <div id="comparisonList" class="comparison-list"></div>
+        </section>
+
+        <section class="budget-section page-section" id="budgetSection" hidden>
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SMART BUDGET MANAGER</span>
+                    <h2>مدیریت هوشمند بودجه</h2>
+                    <p>با هر انتخاب، وضعیت هزینه‌ها و بودجه باقی‌مانده را ببین.</p>
+                </div>
+                <button type="button" class="button button-light" id="resetPlan">شروع دوباره</button>
+            </div>
+
+            <div class="budget-dashboard">
+                <div class="budget-overview">
+                    <div class="budget-stat">
+                        <span>بودجه اولیه</span>
+                        <strong id="initialBudget">۰ تومان</strong>
+                    </div>
+                    <div class="budget-stat">
+                        <span>هزینه خرید</span>
+                        <strong id="totalCost">۰ تومان</strong>
+                    </div>
+                    <div class="budget-stat remaining-stat">
+                        <span>بودجه باقی‌مانده</span>
+                        <strong id="remainingBudget">۰ تومان</strong>
+                    </div>
+                </div>
+
+                <div class="budget-progress">
+                    <div class="progress-heading">
+                        <span>میزان مصرف بودجه</span>
+                        <strong id="budgetPercentage">۰٪</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div id="budgetProgressBar" class="progress-fill"></div>
+                    </div>
+                    <p id="budgetMessage" class="budget-message">هنوز محصولی به سبد خرید اضافه نشده است.</p>
+                </div>
+            </div>
+
+            <div class="cart-container">
+                <div class="cart-heading">
+                    <h3>محصولات انتخاب‌شده</h3>
+                    <span id="cartCount" class="cart-count">۰ محصول</span>
+                </div>
+
+                <div id="cartList" class="cart-list"></div>
+
+                <div id="cartEmpty" class="empty-cart">
+                    <span>🛒</span>
+                    <p>سبد خریدت هنوز خالی است.</p>
+                    <small>از بخش مقایسه، مدل دلخواهت را انتخاب کن.</small>
+                </div>
+            </div>
+
+            <div id="budgetWarning" class="budget-warning" hidden>
+                <h3>هزینه سبد از بودجه بیشتر می‌شود.</h3>
+                <p id="budgetWarningText"></p>
+
+                <div class="warning-actions">
+                    <button type="button" id="increaseBudget" class="button button-primary">افزایش بودجه</button>
+                    <button type="button" id="showAlternatives" class="button button-gold">مشاهده گزینه‌های ارزان‌تر</button>
+                    <button type="button" id="cancelBudgetIncrease" class="button button-light">فعلاً نه</button>
+                </div>
+            </div>
+
+            <div id="alternativesSection" class="alternatives-section" hidden>
+                <div class="section-heading compact-heading">
+                    <div>
+                        <span class="section-label">SMART ALTERNATIVES</span>
+                        <h2>گزینه‌های اقتصادی‌تر</h2>
+                        <p>مدل‌هایی که در بودجه فعلی‌ات می‌گنجند.</p>
+                    </div>
+                </div>
+                <div id="alternativesList" class="alternatives-list"></div>
+            </div>
+
+            <div id="extraSuggestionsSection" class="extra-suggestions-section" hidden>
+                <div class="section-heading compact-heading">
+                    <div>
+                        <span class="section-label">MORE IDEAS</span>
+                        <h2>با بودجه باقی‌مانده</h2>
+                        <p>اگر بودجه‌ای باقی مانده، این دسته‌ها هم در بودجه‌ات می‌گنجند.</p>
+                    </div>
+                </div>
+                <div id="extraSuggestionsList" class="extra-suggestions-list"></div>
+            </div>
+
+            <div class="final-summary">
+                <span>مجموع هزینه سبد خرید</span>
+                <strong id="finalTotal">۰ تومان</strong>
+                <p id="finalRemaining">بودجه باقی‌مانده: ۰ تومان</p>
+            </div>
+        </section>
+
+        <section class="advisor-modal" id="advisorModal" hidden>
+            <div class="advisor-content">
+                <button type="button" class="close-button" id="closeAdvisor" aria-label="بستن پنجره">×</button>
+
+                <span class="section-label">LET'S PLAN YOUR HOME</span>
+                <h2>برنامه خرید جهیزیه</h2>
+
+                <p class="modal-description">
+                    ابتدا بودجه و کالاهای موردنیازت را مشخص کن.
+                    سپس برای هر دسته، روش جست‌وجوی مناسب خودت را انتخاب کن.
+                </p>
+
+                <form id="advisorForm" novalidate>
+                    <div class="form-group">
+                        <label for="budget">بودجه کل خرید (تومان)</label>
+                        <input type="text" inputmode="numeric" id="budget" name="budget"
+                            class="money-input" placeholder="مثلاً ۴۰۰٬۰۰۰٬۰۰۰" autocomplete="off">
+                        <small id="budgetWords" class="amount-words"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>چه کالاهایی نیاز داری؟</label>
+                        <p class="field-hint">می‌توانی چند دسته را انتخاب کنی.</p>
+
+                        <div class="category-options">
+                            <label class="category-option"><input type="checkbox" name="products" value="یخچال"><span>🧊 یخچال</span></label>
+                            <label class="category-option"><input type="checkbox" name="products" value="لباسشویی"><span>🫧 لباسشویی</span></label>
+                            <label class="category-option"><input type="checkbox" name="products" value="اجاق گاز" ><span>🍳 اجاق گاز</span></label>
+                            <label class="category-option"><input type="checkbox" name="products" value="جاروبرقی"><span>🧹 جاروبرقی</span></label>
+                            <label class="category-option"><input type="checkbox" name="products" value="ظرفشویی"><span>🍽️ ظرفشویی</span></label>
+                            <label class="category-option"><input type="checkbox" name="products" value="مایکروویو"><span>🍲 مایکروویو</span></label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>روش جست‌وجوی هر دسته</label>
+                        <p class="field-hint">برای هر کالا می‌توانی روش جست‌وجوی متفاوتی داشته باشی.</p>
+                        <div id="categorySearchSettings" class="category-search-settings"></div>
+                    </div>
+
+                    <p id="formError" class="form-error" role="alert" hidden></p>
+
+                    <button type="submit" class="button button-primary submit-button">
+                        نمایش و مقایسه محصولات
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section class="details-modal" id="detailsModal" hidden>
+            <div class="details-content">
+                <button type="button" class="close-button" id="closeDetails" aria-label="بستن پنجره">×</button>
+                <div id="detailsBody"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <span class="brand-symbol" aria-hidden="true">مهر</span>
+            <!-- <strong>مهر</strong> -->
+        </div>
+        <h3>از مهر تا آغاز زندگی</h3>
+        <p>مشارکت، همراهی و رفاه؛ برای انتخابی آگاهانه و خریدی متناسب با بودجه.</p>
+        <div class="footer-line"></div>
+        <small>نمونه اولیه پروژه مهندسی نرم‌افزار</small>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
