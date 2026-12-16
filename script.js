@@ -203,16 +203,17 @@ function numberToPersianWords(number) {
     return parts.join(" و ") + " تومان";
 }
 
+
 /* =========================================
-   5. دریافت اطلاعات محصولات از JSON
+   5. دریافت اطلاعات محصولات از دیتابیس
 ========================================= */
 
 async function loadProducts() {
     try {
-        const response = await fetch("products.json");
+        const response = await fetch("/api/products");
 
         if (!response.ok) {
-            throw new Error("فایل products.json دریافت نشد.");
+            throw new Error(`خطا در دریافت محصولات: HTTP ${response.status}`);
         }
 
         const data = await response.json();
@@ -224,17 +225,19 @@ async function loadProducts() {
         products = data;
 
         displayProducts(products);
+        restoreStateAfterLoad();
 
     } catch (error) {
-        console.error("خطا در دریافت محصولات:", error);
+        console.error("خطا در دریافت محصولات از دیتابیس:", error);
 
-        productList.innerHTML = `
-            <p class="loading-message">
-                دریافت اطلاعات محصولات ناموفق بود.
-                مطمئن شو فایل products.json در کنار index.html قرار دارد
-                و سایت را با Live Server اجرا کرده‌ای.
-            </p>
-        `;
+        if (el.productList) {
+            el.productList.innerHTML = `
+                <p class="loading-message">
+                    دریافت محصولات از دیتابیس انجام نشد.
+                    سرور مِهر را بررسی کن.
+                </p>
+            `;
+        }
     }
 }
 
