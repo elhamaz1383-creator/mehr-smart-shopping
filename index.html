@@ -23,7 +23,11 @@
 
         <nav class="main-nav">
             <a href="#home">صفحه اصلی</a>
-            <a href="#products">محصولات</a>
+            <div class="products-nav-item">
+                <a href="#products" id="productsNavLink">محصولات</a>
+                <button type="button" class="products-nav-toggle" id="productsNavToggle" aria-label="نمایش دسته‌بندی محصولات" aria-expanded="false">⌄</button>
+                <div class="products-dropdown" id="productsDropdown" hidden></div>
+            </div>
             <a href="#how-it-works">راهنمای خرید</a>
             <a href="#budgetSection" id="cartLink">سبد خرید</a>
         </nav>
@@ -145,7 +149,8 @@
                     aria-label="جست‌وجوی محصولات">
             </div>
 
-            <div id="productList" class="product-grid">
+            <div id="categoryQuickLinks" class="category-quick-links" aria-label="دسترسی سریع به دسته‌ها"></div>
+            <div id="productList" class="product-catalog">
                 <p class="loading-message">در حال دریافت اطلاعات محصولات...</p>
             </div>
         </section>
@@ -164,7 +169,21 @@
                 قیمت‌ها و امتیازهای این نسخه نمونه آزمایشی هستند.
             </div>
 
-            <div id="comparisonList" class="comparison-list"></div>
+            <div class="comparison-workspace">
+                <div id="comparisonList" class="comparison-list"></div>
+                <aside class="sticky-budget-panel" id="stickyBudgetPanel" aria-label="خلاصه بودجه">
+                    <details class="sticky-budget-details">
+                    <summary>خلاصه بودجه</summary>
+                    <div class="sticky-budget-stat"><span>بودجه اولیه</span><strong id="stickyInitialBudget">۰ تومان</strong></div>
+                    <div class="sticky-budget-stat"><span>هزینه انتخاب‌ها</span><strong id="stickyTotalCost">۰ تومان</strong></div>
+                    <div class="sticky-budget-stat"><span>بودجه باقی‌مانده</span><strong id="stickyRemainingBudget">۰ تومان</strong></div>
+                    <div class="progress-track"><div id="stickyBudgetProgress" class="progress-fill"></div></div>
+                    <p id="stickyBudgetPercent" class="field-hint">۰٪ مصرف بودجه</p>
+                    <h4>انتخاب‌های فعلی</h4>
+                    <div id="stickyCartItems" class="sticky-cart-items"><small>هنوز محصولی انتخاب نشده است.</small></div>
+                    </details>
+                </aside>
+            </div>
         </section>
 
         <section class="budget-section page-section" id="budgetSection" hidden>
@@ -174,7 +193,10 @@
                     <h2>مدیریت هوشمند بودجه</h2>
                     <p>با هر انتخاب، وضعیت هزینه‌ها و بودجه باقی‌مانده را ببین.</p>
                 </div>
-                <button type="button" class="button button-light" id="resetPlan">شروع دوباره</button>
+                <div class="budget-heading-actions">
+                    <button type="button" class="button button-outline" id="editAdvisor">شروع مشاوره خرید</button>
+                    <button type="button" class="button button-light" id="resetPlan">شروع دوباره</button>
+                </div>
             </div>
 
             <div class="budget-dashboard">
@@ -253,7 +275,7 @@
                 <div id="extraSuggestionsList" class="extra-suggestions-list"></div>
             </div>
 
-            <div class="final-summary">
+            <div class="final-summary" id="finalSummary">
                 <span>مجموع هزینه سبد خرید</span>
                 <strong id="finalTotal">۰ تومان</strong>
                 <p id="finalRemaining">بودجه باقی‌مانده: ۰ تومان</p>
@@ -317,6 +339,19 @@
         </section>
 
     </main>
+
+    <div class="mobile-budget-dock" id="mobileBudgetDock" hidden>
+        <details id="mobileBudgetDetails">
+            <summary><span>بودجه باقی‌مانده</span><strong id="mobileRemainingBudget">۰ تومان</strong><span class="dock-chevron">⌃</span></summary>
+            <div class="mobile-budget-content">
+                <div class="sticky-budget-stat"><span>بودجه اولیه</span><strong id="mobileInitialBudget">۰ تومان</strong></div>
+                <div class="sticky-budget-stat"><span>هزینه انتخاب‌ها</span><strong id="mobileTotalCost">۰ تومان</strong></div>
+                <div class="progress-track"><div id="mobileBudgetProgress" class="progress-fill"></div></div>
+                <div id="mobileCartItems" class="sticky-cart-items"></div>
+                <button type="button" class="button button-outline" id="mobileEditAdvisor">ویرایش مشاوره</button>
+            </div>
+        </details>
+    </div>
 
     <footer class="site-footer">
         <div class="footer-brand">

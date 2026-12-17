@@ -3,576 +3,1884 @@
     "id": 1,
     "name": "یخچال فریزر دوقلو",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SN6-1193SS",
     "category": "یخچال",
     "price": 50000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 2,
     "name": "یخچال فریزر دوقلو",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SN6-1200W",
     "category": "یخچال",
     "price": 58000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 3,
     "name": "یخچال فریزر دوقلو",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XRF-680S",
     "category": "یخچال",
     "price": 65000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 4,
     "name": "یخچال فریزر دوقلو",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XRF-720B",
     "category": "یخچال",
     "price": 72000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 5,
     "name": "یخچال فریزر دوقلو",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DW-610S",
     "category": "یخچال",
     "price": 80000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 6,
     "name": "یخچال فریزر دوقلو",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DW-680X",
     "category": "یخچال",
     "price": 88000000,
     "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
-    "energyEfficiencyScore": 9,
+    "energyEfficiencyScore": 10,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 7,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SWM-843",
     "category": "لباسشویی",
     "price": 25000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 8,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SWM-852",
     "category": "لباسشویی",
     "price": 30000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 9,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XQW-814",
     "category": "لباسشویی",
     "price": 35000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 10,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XQW-914",
     "category": "لباسشویی",
     "price": 40000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 11,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DW-8140",
     "category": "لباسشویی",
     "price": 45000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 12,
     "name": "ماشین لباسشویی ۸ کیلویی",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DW-9140",
     "category": "لباسشویی",
     "price": 52000000,
     "image": "images/products/1682927341.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
-    "energyEfficiencyScore": 9,
+    "energyEfficiencyScore": 10,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 13,
     "name": "اجاق گاز پنج شعله",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SGC-510",
     "category": "اجاق گاز",
     "price": 12000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 14,
     "name": "اجاق گاز پنج شعله",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SGC-520",
     "category": "اجاق گاز",
     "price": 15000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 15,
     "name": "اجاق گاز پنج شعله",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XGC-510",
     "category": "اجاق گاز",
     "price": 18000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 16,
     "name": "اجاق گاز پنج شعله",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XGC-520",
     "category": "اجاق گاز",
     "price": 22000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 17,
     "name": "اجاق گاز پنج شعله",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DGC-510",
     "category": "اجاق گاز",
     "price": 25000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 18,
     "name": "اجاق گاز پنج شعله",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DGC-520",
     "category": "اجاق گاز",
     "price": 29000000,
     "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
-    "energyEfficiencyScore": 9,
+    "energyEfficiencyScore": 10,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 19,
     "name": "جاروبرقی خانگی",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SVC-2200",
     "category": "جاروبرقی",
     "price": 8000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 20,
     "name": "جاروبرقی خانگی",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SVC-2400",
     "category": "جاروبرقی",
     "price": 10000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 21,
     "name": "جاروبرقی خانگی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XVC-2000",
     "category": "جاروبرقی",
     "price": 12000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 22,
     "name": "جاروبرقی خانگی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XVC-2200",
     "category": "جاروبرقی",
     "price": 14000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 23,
     "name": "جاروبرقی خانگی",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DVC-2400",
     "category": "جاروبرقی",
     "price": 17000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 24,
     "name": "جاروبرقی خانگی",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DVC-2600",
     "category": "جاروبرقی",
     "price": 20000000,
     "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
-    "energyEfficiencyScore": 9,
+    "energyEfficiencyScore": 10,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 25,
     "name": "ماشین ظرفشویی",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SDW-1460",
     "category": "ظرفشویی",
     "price": 22000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 26,
     "name": "ماشین ظرفشویی",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SDW-1465",
     "category": "ظرفشویی",
     "price": 26000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 27,
     "name": "ماشین ظرفشویی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XDW-1460",
     "category": "ظرفشویی",
     "price": 30000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 28,
     "name": "ماشین ظرفشویی",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XDW-1465",
     "category": "ظرفشویی",
     "price": 34000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 29,
     "name": "ماشین ظرفشویی",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DDW-1460",
     "category": "ظرفشویی",
     "price": 40000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 30,
     "name": "ماشین ظرفشویی",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DDW-1465",
     "category": "ظرفشویی",
     "price": 45000000,
     "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
-    "energyEfficiencyScore": 9,
+    "energyEfficiencyScore": 10,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 31,
     "name": "مایکروویو",
     "brand": "اسنوا",
-    "model": "مدل A1",
+    "model": "SMO-28L",
     "category": "مایکروویو",
     "price": 7000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
-    "pros": ["قیمت مناسب", "کاربری ساده"],
-    "cons": ["امکانات جانبی محدود"],
+    "pros": [
+      "قیمت مناسب",
+      "کاربری ساده"
+    ],
+    "cons": [
+      "امکانات جانبی محدود"
+    ],
     "qualityScore": 6,
-    "energyEfficiencyScore": 6,
+    "energyEfficiencyScore": 7,
     "valueScore": 9,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A",
+    "qualityStars": 3,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 32,
     "name": "مایکروویو",
     "brand": "اسنوا",
-    "model": "مدل A2",
+    "model": "SMO-30L",
     "category": "مایکروویو",
     "price": 9000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
-    "pros": ["امکانات بیشتر از مدل پایه", "قیمت متعادل"],
-    "cons": ["قیمت بیشتر از مدل پایه"],
+    "pros": [
+      "امکانات بیشتر از مدل پایه",
+      "قیمت متعادل"
+    ],
+    "cons": [
+      "قیمت بیشتر از مدل پایه"
+    ],
     "qualityScore": 7,
-    "energyEfficiencyScore": 7,
+    "energyEfficiencyScore": 8,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 33,
     "name": "مایکروویو",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B1",
+    "model": "XMO-30L",
     "category": "مایکروویو",
     "price": 11000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
-    "pros": ["تعادل قیمت و امکانات", "کیفیت ساخت مناسب"],
-    "cons": ["هزینه بیشتر از مدل اقتصادی"],
+    "pros": [
+      "تعادل قیمت و امکانات",
+      "کیفیت ساخت مناسب"
+    ],
+    "cons": [
+      "هزینه بیشتر از مدل اقتصادی"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 8,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 34,
     "name": "مایکروویو",
     "brand": "ایکس‌ویژن",
-    "model": "مدل B2",
+    "model": "XMO-34L",
     "category": "مایکروویو",
     "price": 13000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
-    "pros": ["امکانات بیشتر", "مصرف بهینه"],
-    "cons": ["قیمت نسبتاً بالا"],
+    "pros": [
+      "امکانات بیشتر",
+      "مصرف بهینه"
+    ],
+    "cons": [
+      "قیمت نسبتاً بالا"
+    ],
     "qualityScore": 8,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 35,
     "name": "مایکروویو",
     "brand": "دوو",
-    "model": "مدل C1",
+    "model": "DMO-30L",
     "category": "مایکروویو",
     "price": 16000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
-    "pros": ["کیفیت ساخت بالا", "امکانات کامل‌تر"],
-    "cons": ["قیمت بالا"],
+    "pros": [
+      "کیفیت ساخت بالا",
+      "امکانات کامل‌تر"
+    ],
+    "cons": [
+      "قیمت بالا"
+    ],
     "qualityScore": 9,
-    "energyEfficiencyScore": 8,
+    "energyEfficiencyScore": 9,
     "valueScore": 7,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   },
   {
     "id": 36,
     "name": "مایکروویو",
     "brand": "دوو",
-    "model": "مدل C2",
+    "model": "DMO-34L",
     "category": "مایکروویو",
     "price": 19000000,
     "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
-    "pros": ["امکانات گسترده", "بالاترین کیفیت در این دسته"],
-    "cons": ["هزینه خرید زیاد"],
+    "pros": [
+      "امکانات گسترده",
+      "بالاترین کیفیت در این دسته"
+    ],
+    "cons": [
+      "هزینه خرید زیاد"
+    ],
     "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 37,
+    "name": "یخچال فریزر دوقلو",
+    "brand": "اسنوا",
+    "model": "SN-RF620",
+    "category": "یخچال",
+    "price": 63000000,
+    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 38,
+    "name": "یخچال فریزر دوقلو",
+    "brand": "ایکس‌ویژن",
+    "model": "XRF-650W",
+    "category": "یخچال",
+    "price": 75000000,
+    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 39,
+    "name": "یخچال فریزر دوقلو",
+    "brand": "ایکس‌ویژن",
+    "model": "DW-RF700",
+    "category": "یخچال",
+    "price": 88000000,
+    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
     "energyEfficiencyScore": 9,
     "valueScore": 6,
-    "isDemo": true
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 40,
+    "name": "یخچال فریزر دوقلو",
+    "brand": "دوو",
+    "model": "SN-RF730",
+    "category": "یخچال",
+    "price": 103000000,
+    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت کل": "حدود ۶۰۰ لیتر",
+      "نوع کمپرسور": "کمپرسور کم‌مصرف (نمونه)",
+      "سیستم سرمایش": "بدون برفک",
+      "آب‌سردکن": "بسته به پیکربندی نمونه"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 41,
+    "name": "ماشین لباسشویی ۸ کیلویی",
+    "brand": "اسنوا",
+    "model": "SWM-1014",
+    "category": "لباسشویی",
+    "price": 32000000,
+    "image": "images/products/1682927341.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 42,
+    "name": "ماشین لباسشویی ۸ کیلویی",
+    "brand": "ایکس‌ویژن",
+    "model": "XQW-1012",
+    "category": "لباسشویی",
+    "price": 40000000,
+    "image": "images/products/1682927341.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 43,
+    "name": "ماشین لباسشویی ۸ کیلویی",
+    "brand": "ایکس‌ویژن",
+    "model": "DW-1012",
+    "category": "لباسشویی",
+    "price": 49000000,
+    "image": "images/products/1682927341.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
+    "energyEfficiencyScore": 9,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 44,
+    "name": "ماشین لباسشویی ۸ کیلویی",
+    "brand": "دوو",
+    "model": "SWM-1214",
+    "category": "لباسشویی",
+    "price": 58000000,
+    "image": "images/products/1682927341.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت شست‌وشو": "۸ کیلوگرم",
+      "سرعت چرخش": "۱۲۰۰ دور در دقیقه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)",
+      "تعداد برنامه": "۱۴ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 45,
+    "name": "اجاق گاز پنج شعله",
+    "brand": "اسنوا",
+    "model": "SGC-530",
+    "category": "اجاق گاز",
+    "price": 16000000,
+    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 46,
+    "name": "اجاق گاز پنج شعله",
+    "brand": "ایکس‌ویژن",
+    "model": "XGC-530",
+    "category": "اجاق گاز",
+    "price": 21000000,
+    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 47,
+    "name": "اجاق گاز پنج شعله",
+    "brand": "ایکس‌ویژن",
+    "model": "DGC-530",
+    "category": "اجاق گاز",
+    "price": 27000000,
+    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
+    "energyEfficiencyScore": 9,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 48,
+    "name": "اجاق گاز پنج شعله",
+    "brand": "دوو",
+    "model": "SGC-540",
+    "category": "اجاق گاز",
+    "price": 32000000,
+    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "تعداد شعله": "۵ شعله",
+      "جنس صفحه": "استیل یا شیشه (بسته به نمونه)",
+      "نوع فر": "گازی (نمونه)",
+      "سیستم ایمنی": "ترموکوپل (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 49,
+    "name": "جاروبرقی خانگی",
+    "brand": "اسنوا",
+    "model": "SVC-2600",
+    "category": "جاروبرقی",
+    "price": 11000000,
+    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 50,
+    "name": "جاروبرقی خانگی",
+    "brand": "ایکس‌ویژن",
+    "model": "XVC-2500",
+    "category": "جاروبرقی",
+    "price": 14000000,
+    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 51,
+    "name": "جاروبرقی خانگی",
+    "brand": "ایکس‌ویژن",
+    "model": "DVC-2800",
+    "category": "جاروبرقی",
+    "price": 17000000,
+    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
+    "energyEfficiencyScore": 9,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 52,
+    "name": "جاروبرقی خانگی",
+    "brand": "دوو",
+    "model": "SVC-3000",
+    "category": "جاروبرقی",
+    "price": 22000000,
+    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "توان موتور": "۲۲۰۰ وات (نمونه)",
+      "نوع فیلتر": "HEPA (نمونه)",
+      "ظرفیت مخزن": "۴ لیتر (نمونه)",
+      "نوع دستگاه": "کیسه‌ای (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 53,
+    "name": "ماشین ظرفشویی",
+    "brand": "اسنوا",
+    "model": "SDW-1560",
+    "category": "ظرفشویی",
+    "price": 28000000,
+    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 54,
+    "name": "ماشین ظرفشویی",
+    "brand": "ایکس‌ویژن",
+    "model": "XDW-1560",
+    "category": "ظرفشویی",
+    "price": 35000000,
+    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 55,
+    "name": "ماشین ظرفشویی",
+    "brand": "ایکس‌ویژن",
+    "model": "DDW-1560",
+    "category": "ظرفشویی",
+    "price": 41000000,
+    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
+    "energyEfficiencyScore": 9,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 56,
+    "name": "ماشین ظرفشویی",
+    "brand": "دوو",
+    "model": "SDW-1660",
+    "category": "ظرفشویی",
+    "price": 52000000,
+    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۱۴ نفره",
+      "تعداد برنامه": "۷ برنامه (نمونه)",
+      "مصرف آب": "حدود ۱۰ لیتر در چرخه (نمونه)",
+      "نوع موتور": "اینورتر (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 57,
+    "name": "مایکروویو",
+    "brand": "اسنوا",
+    "model": "SMO-34L",
+    "category": "مایکروویو",
+    "price": 10000000,
+    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 7,
+    "energyEfficiencyScore": 8,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A+",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 58,
+    "name": "مایکروویو",
+    "brand": "ایکس‌ویژن",
+    "model": "XMO-38L",
+    "category": "مایکروویو",
+    "price": 13000000,
+    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 8,
+    "energyEfficiencyScore": 9,
+    "valueScore": 8,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 4,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 59,
+    "name": "مایکروویو",
+    "brand": "ایکس‌ویژن",
+    "model": "DMO-38L",
+    "category": "مایکروویو",
+    "price": 16000000,
+    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 9,
+    "energyEfficiencyScore": 9,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A++",
+    "qualityStars": 4,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
+  },
+  {
+    "id": 60,
+    "name": "مایکروویو",
+    "brand": "دوو",
+    "model": "SMO-40L",
+    "category": "مایکروویو",
+    "price": 21000000,
+    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
+    "pros": [
+      "ترکیب امکانات متناسب با این رده",
+      "مشخصات فنی قابل مقایسه"
+    ],
+    "cons": [
+      "اطلاعات واقعی سازنده تأیید نشده است",
+      "قیمت صرفاً نمونه آزمایشی است"
+    ],
+    "qualityScore": 10,
+    "energyEfficiencyScore": 10,
+    "valueScore": 6,
+    "isDemo": true,
+    "energyClass": "A+++",
+    "qualityStars": 5,
+    "valueStars": 3,
+    "specifications": {
+      "ظرفیت": "۳۰ لیتر",
+      "توان مایکروویو": "۹۰۰ وات (نمونه)",
+      "توان گریل": "۱۰۰۰ وات (نمونه)",
+      "برنامه پخت": "۸ برنامه (نمونه)"
+    },
+    "dataNotice": "اطلاعات و مدل نمایشی هستند و مشخصات سازنده محسوب نمی‌شوند."
   }
 ]

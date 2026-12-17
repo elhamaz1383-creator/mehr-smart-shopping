@@ -1,61 +1,49 @@
-
-from flask import Flask, jsonify, send_from_directory, abort
-from database import get_connection, initialize_database
-from contextlib import closing
+"""Flask application for Mehr Smart Shopping Assistant."""
 import json
-from pathlib import Path
-
-BASE_DIR = Path(__file__).parent
+from flask import Flask, jsonify, send_from_directory
+from database import BASE_DIR, get_connection, initialize_database
 
 app = Flask(__name__, static_folder=None)
-
 initialize_database()
 
 
 def format_product(row):
     product = dict(row)
-    product["pros"] = json.loads(product["pros"] or "[]")
-    product["cons"] = json.loads(product["cons"] or "[]")
-    product["isDemo"] = bool(product["isDemo"])
+    for field, fallback in (("pros", []), ("cons", []), ("specifications", {})):
+        try:
+            product[field] = json.loads(product.get(field) or json.dumps(fallback))
+        except (TypeError, json.JSONDecodeError):
+            product[field] = fallback
+    product["isDemo"] = bool(product.get("isDemo", True))
     return product
 
 
-@app.route("/")
+@app.get("/")
 def home():
     return send_from_directory(BASE_DIR, "index.html")
 
 
-@app.route("/api/products")
+@app.get("/api/products")
 def get_products():
-    with closing(get_connection()) as connection:
-        rows = connection.execute(
-            "SELECT * FROM products ORDER BY id"
-        ).fetchall()
-
+    with get_connection() as connection:
+        rows = connection.execute("SELECT * FROM products ORDER BY id").fetchall()
     return jsonify([format_product(row) for row in rows])
 
 
-@app.route("/api/products/<int:product_id>")
+@app.get("/api/products/<int:product_id>")
 def get_product(product_id):
-    with closing(get_connection()) as connection:
-        row = connection.execute(
-            "SELECT * FROM products WHERE id = ?",
-            (product_id,)
-        ).fetchone()
-
+    with get_connection() as connection:
+        row = connection.execute("SELECT * FROM products WHERE id = ?", (product_id,)).fetchone()
     if row is None:
-        return jsonify({"error": "Product not found"}), 404
-
+        return jsonify({"error": "محصول پیدا نشد."}), 404
     return jsonify(format_product(row))
 
 
-@app.route("/<path:filename>")
-def serve_files(filename):
-    if filename in ("style.css", "script.js") or filename.startswith("images/"):
-        return send_from_directory(BASE_DIR, filename)
-
-    abort(404)
+@app.get("/<path:filename>")
+def static_files(filename):
+    # Only serve files inside the project directory (including style.css, script.js and images).
+    return send_from_directory(BASE_DIR, filename)
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="127.0.0.1", port=5000, debug=True)

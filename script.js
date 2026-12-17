@@ -68,6 +68,8 @@ let initialBudget = 0;
 
 let currentSearchQuery = "";
 let pendingOverBudgetProduct = null;
+let isEditingAdvisor = false;
+const STATE_KEY = "mehr-shopping-state-v2";
 
 /* =========================================
    3. توابع عمومی
@@ -223,15 +225,18 @@ async function loadProducts() {
         }
 
         products = data;
+        const stickyDetails = document.querySelector(".sticky-budget-details");
+        if (stickyDetails && window.matchMedia("(min-width: 761px)").matches) stickyDetails.open = true;
 
         displayProducts(products);
+        buildCategoryNavigation();
         restoreStateAfterLoad();
 
     } catch (error) {
         console.error("خطا در دریافت محصولات از دیتابیس:", error);
 
-        if (el.productList) {
-            el.productList.innerHTML = `
+        if (productList) {
+            productList.innerHTML = `
                 <p class="loading-message">
                     دریافت محصولات از دیتابیس انجام نشد.
                     سرور مِهر را بررسی کن.
@@ -246,27 +251,20 @@ async function loadProducts() {
 ========================================= */
 
 function createProductVisual(product) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "image-wrap";
     const fallback = document.createElement("div");
-
     fallback.className = "product-icon";
     fallback.textContent = getProductIcon(product);
-
-    if (!product.image) {
-        return fallback;
-    }
-
+    if (!product.image) { wrapper.appendChild(fallback); return wrapper; }
     const image = document.createElement("img");
-
     image.className = "product-image";
     image.src = product.image;
     image.alt = product.name;
     image.loading = "lazy";
-
-    image.onerror = function () {
-        image.replaceWith(fallback);
-    };
-
-    return image;
+    image.onerror = function () { image.replaceWith(fallback); };
+    wrapper.appendChild(image);
+    return wrapper;
 }
 
 /* =========================================
@@ -275,59 +273,74 @@ function createProductVisual(product) {
 
 function displayProducts(items) {
     productList.replaceChildren();
-
-    if (items.length === 0) {
+    if (!items.length) {
         const message = document.createElement("p");
         message.className = "loading-message";
         message.textContent = "محصولی با این مشخصات پیدا نشد.";
-
         productList.appendChild(message);
         return;
     }
 
+    const categories = [...new Set(products.map(product => product.category))];
+    const grouped = new Map();
     items.forEach(product => {
-        const card = document.createElement("article");
-        card.className = "product-card";
+        if (!grouped.has(product.category)) grouped.set(product.category, []);
+        grouped.get(product.category).push(product);
+    });
 
-        const category = document.createElement("span");
-        category.className = "category";
-        category.textContent = product.category;
-
+    categories.forEach(category => {
+        const categoryItems = grouped.get(category);
+        if (!categoryItems || !categoryItems.length) return;
+        const section = document.createElement("section");
+        section.className = "catalog-category";
+        section.id = "catalog-" + safeName(category);
+        const heading = document.createElement("div");
+        heading.className = "catalog-category-heading";
         const title = document.createElement("h3");
-        title.textContent = product.name;
-
-        const brand = document.createElement("p");
-        brand.textContent = "برند: " + product.brand;
-
-        const model = document.createElement("p");
-        model.textContent = "مدل: " + product.model;
-
-        const price = document.createElement("strong");
-        price.className = "product-price";
-        price.textContent = formatPrice(product.price);
-
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "details-button";
-        button.textContent = "مشاهده جزئیات";
-
-        button.addEventListener("click", function () {
-            showProductDetails(product);
+        title.textContent = getProductIcon({category}) + " " + category;
+        const count = document.createElement("span");
+        count.textContent = categoryItems.length.toLocaleString("fa-IR") + " محصول";
+        heading.append(title, count);
+        const grid = document.createElement("div");
+        grid.className = "product-grid";
+        categoryItems.forEach(product => {
+            const card = document.createElement("article");
+            card.className = "product-card";
+            const title = document.createElement("h3"); title.textContent = product.name;
+            const brand = document.createElement("p"); brand.textContent = "برند: " + product.brand;
+            const model = document.createElement("p"); model.textContent = "مدل: " + product.model;
+            const price = document.createElement("strong"); price.className = "product-price"; price.textContent = formatPrice(product.price);
+            const button = document.createElement("button"); button.type = "button"; button.className = "details-button"; button.textContent = "مشاهده جزئیات بیشتر";
+            button.addEventListener("click", () => showProductDetails(product));
+            card.append(createProductVisual(product), title, brand, model, price, button);
+            grid.appendChild(card);
         });
-
-        card.append(
-            createProductVisual(product),
-            category,
-            title,
-            brand,
-            model,
-            price,
-            button
-        );
-
-        productList.appendChild(card);
+        section.append(heading, grid);
+        productList.appendChild(section);
     });
 }
+
+function buildCategoryNavigation() {
+    const categories = [...new Set(products.map(product => product.category))];
+    const dropdown = $("productsDropdown");
+    const quickLinks = $("categoryQuickLinks");
+    dropdown.replaceChildren(); quickLinks.replaceChildren();
+    categories.forEach(category => {
+        const target = "#catalog-" + safeName(category);
+        const link = document.createElement("a"); link.href = target; link.textContent = getProductIcon({category}) + " " + category;
+        link.addEventListener("click", () => { dropdown.hidden = true; $("productsNavToggle").setAttribute("aria-expanded", "false"); });
+        dropdown.appendChild(link);
+        const chip = document.createElement("a"); chip.href = target; chip.textContent = category; quickLinks.appendChild(chip);
+    });
+}
+
+$("productsNavToggle").addEventListener("click", () => {
+    const dropdown = $("productsDropdown"); dropdown.hidden = !dropdown.hidden;
+    $("productsNavToggle").setAttribute("aria-expanded", String(!dropdown.hidden));
+});
+document.addEventListener("click", event => {
+    if (!event.target.closest(".products-nav-item")) { $("productsDropdown").hidden = true; $("productsNavToggle").setAttribute("aria-expanded", "false"); }
+});
 
 /* =========================================
    8. جست‌وجوی عمومی کاتالوگ
@@ -353,9 +366,20 @@ searchInput.addEventListener("input", function () {
 ========================================= */
 
 function showAdvisor() {
+    if (initialBudget > 0) isEditingAdvisor = true;
     advisorModal.hidden = false;
     document.body.style.overflow = "hidden";
+    if (initialBudget > 0 && !budgetInput.value) budgetInput.value = formatInputMoney(initialBudget);
     renderCategorySettings();
+    const savedCategories = selectedCategories.length ? selectedCategories : [];
+    advisorForm.querySelectorAll('input[name="products"]').forEach(input => { input.checked = savedCategories.includes(input.value); });
+    renderCategorySettings();
+    if (savedCategories.length) {
+        advisorForm.querySelectorAll("[data-setting-field]").forEach(input => {
+            const setting = categorySettings[input.dataset.settingCategory];
+            if (setting) input.value = setting[input.dataset.settingField] || "";
+        });
+    }
 }
 
 function hideAdvisor() {
@@ -431,7 +455,7 @@ function renderCategorySettings() {
                 brand: "",
                 minPrice: "",
                 maxPrice: "",
-                priority: "value"
+                priorities: ["value"]
             };
         }
 
@@ -554,36 +578,11 @@ function renderCategorySettings() {
                     <label>مهم‌ترین اولویت در انتخاب</label>
 
                     <div class="priority-options">
-                        <label class="priority-option">
-                            <input
-                                type="radio"
-                                name="priority-${safeName(category)}"
-                                value="quality"
-                                ${setting.priority === "quality" ? "checked" : ""}
-                            >
-                            <span>⭐ کیفیت و دوام</span>
-                        </label>
-
-                        <label class="priority-option">
-                            <input
-                                type="radio"
-                                name="priority-${safeName(category)}"
-                                value="energy"
-                                ${setting.priority === "energy" ? "checked" : ""}
-                            >
-                            <span>⚡ بهره‌وری انرژی</span>
-                        </label>
-
-                        <label class="priority-option">
-                            <input
-                                type="radio"
-                                name="priority-${safeName(category)}"
-                                value="value"
-                                ${setting.priority === "value" ? "checked" : ""}
-                            >
-                            <span>💰 ارزش خرید</span>
-                        </label>
+                        <label class="priority-option"><input type="checkbox" name="priority-${safeName(category)}" value="quality" ${(setting.priorities || ["value"]).includes("quality") ? "checked" : ""}><span>⭐ کیفیت و دوام</span></label>
+                        <label class="priority-option"><input type="checkbox" name="priority-${safeName(category)}" value="energy" ${(setting.priorities || ["value"]).includes("energy") ? "checked" : ""}><span>⚡ بهره‌وری انرژی</span></label>
+                        <label class="priority-option"><input type="checkbox" name="priority-${safeName(category)}" value="value" ${(setting.priorities || ["value"]).includes("value") ? "checked" : ""}><span>💰 ارزش خرید</span></label>
                     </div>
+                    <small class="priority-weight-hint" data-priority-hint="${safeName(category)}"></small>
                 </div>
             `;
         }
@@ -631,12 +630,17 @@ function renderCategorySettings() {
         .forEach(input => {
             input.addEventListener("change", function () {
                 const category = getCategoryFromName(input.name);
-
-                if (category) {
-                    categorySettings[category].priority = input.value;
-                }
+                if (!category) return;
+                const checked = Array.from(categorySearchSettings.querySelectorAll(`input[name="${input.name}"]:checked`)).map(item => item.value);
+                categorySettings[category].priorities = checked.length ? checked : [input.value];
+                if (!checked.length) input.checked = true;
+                updatePriorityWeightsHint(category);
             });
         });
+    categorySearchSettings.querySelectorAll(".priority-option input").forEach(input => {
+        const category = getCategoryFromName(input.name);
+        if (category) updatePriorityWeightsHint(category);
+    });
 }
 
 function safeName(value) {
@@ -710,40 +714,41 @@ function escapeHTML(value) {
     })[char]);
 }
 
+
+function getEnergyClass(product) {
+    return product.energyClass || ({10:"A+++",9:"A++",8:"A+",7:"A",6:"B",5:"C",4:"D"}[Number(product.energyEfficiencyScore)] || "—");
+}
+function starMarkup(score) {
+    const count = Math.max(0, Math.min(5, Math.round(Number(score || 0) / 2)));
+    return `<span class="star-rating" aria-label="${count} از ۵">${"★".repeat(count)}<span class="empty-stars">${"☆".repeat(5-count)}</span></span>`;
+}
+
 /* =========================================
    14. محاسبه امتیاز بر اساس اولویت
 ========================================= */
 
-function getWeightedScore(product, priority) {
-    const quality = Number(product.qualityScore || 0);
-    const energy = Number(product.energyEfficiencyScore || 0);
-    const value = Number(product.valueScore || 0);
+function getPriorityWeights(priorities = []) {
+    const selected = new Set(priorities);
+    const count = selected.size;
+    if (count === 0) return { quality: 0.20, energy: 0.20, value: 0.60 };
+    if (count === 3) return { quality: 1/3, energy: 1/3, value: 1/3 };
+    const weights = { quality: 0.20, energy: 0.20, value: 0.20 };
+    selected.forEach(key => weights[key] = count === 1 ? 0.60 : 0.40);
+    return weights;
+}
 
-    const weights = {
-        quality: {
-            quality: 0.60,
-            energy: 0.20,
-            value: 0.20
-        },
-        energy: {
-            quality: 0.20,
-            energy: 0.60,
-            value: 0.20
-        },
-        value: {
-            quality: 0.20,
-            energy: 0.20,
-            value: 0.60
-        }
-    };
+function updatePriorityWeightsHint(category) {
+    const setting = categorySettings[category] || {};
+    const weights = getPriorityWeights(setting.priorities || ["value"]);
+    const hint = categorySearchSettings.querySelector(`[data-priority-hint="${safeName(category)}"]`);
+    if (hint) hint.textContent = `وزن کیفیت ${Math.round(weights.quality*100)}٪، انرژی ${Math.round(weights.energy*100)}٪، ارزش خرید ${Math.round(weights.value*100)}٪`;
+}
 
-    const selectedWeights = weights[priority] || weights.value;
-
-    return (
-        quality * selectedWeights.quality +
-        energy * selectedWeights.energy +
-        value * selectedWeights.value
-    );
+function getWeightedScore(product, priorities) {
+    const weights = getPriorityWeights(Array.isArray(priorities) ? priorities : [priorities || "value"]);
+    return Number(product.qualityScore || 0) * weights.quality +
+        Number(product.energyEfficiencyScore || 0) * weights.energy +
+        Number(product.valueScore || 0) * weights.value;
 }
 
 /* =========================================
@@ -753,7 +758,7 @@ function getWeightedScore(product, priority) {
 function getProductsForCategory(category) {
     const setting = categorySettings[category] || {
         method: "price",
-        priority: "value"
+        priorities: ["value"]
     };
 
     let result = products.filter(
@@ -784,8 +789,8 @@ function getProductsForCategory(category) {
     );
 
     result.sort((a, b) =>
-        getWeightedScore(b, setting.priority) -
-        getWeightedScore(a, setting.priority)
+        getWeightedScore(b, setting.priorities || ["value"]) -
+        getWeightedScore(a, setting.priorities || ["value"])
     );
 
     return result;
@@ -855,7 +860,8 @@ advisorForm.addEventListener("submit", function (event) {
     initialBudget = enteredBudget;
     selectedCategories = categories;
 
-    cart = [];
+    if (!isEditingAdvisor) cart = [];
+    isEditingAdvisor = false;
     pendingOverBudgetProduct = null;
 
     budgetWarning.hidden = true;
@@ -869,6 +875,7 @@ advisorForm.addEventListener("submit", function (event) {
     budgetSection.hidden = false;
 
     hideAdvisor();
+    saveState();
 
     comparisonSection.scrollIntoView({
         behavior: "smooth",
@@ -901,7 +908,7 @@ function renderComparisons() {
         methodInfo.textContent = setting.method === "brand"
             ? "روش جست‌وجو: برند " + setting.brand
             : "روش جست‌وجو: محدوده قیمت و اولویت " +
-                getPriorityTitle(setting.priority);
+                getPriorityTitle(setting.priorities || ["value"]);
 
         const grid = document.createElement("div");
         grid.className = "comparison-grid";
@@ -920,13 +927,9 @@ function renderComparisons() {
 }
 
 function getPriorityTitle(priority) {
-    const titles = {
-        quality: "کیفیت و دوام",
-        energy: "بهره‌وری انرژی",
-        value: "ارزش خرید"
-    };
-
-    return titles[priority] || "ارزش خرید";
+    const titles = { quality: "کیفیت و دوام", energy: "بهره‌وری انرژی", value: "ارزش خرید" };
+    const list = Array.isArray(priority) ? priority : [priority || "value"];
+    return list.map(key => titles[key]).filter(Boolean).join("، ") || "ارزش خرید";
 }
 
 function createComparisonCard(product, index, setting) {
@@ -965,9 +968,9 @@ function createComparisonCard(product, index, setting) {
     scores.className = "product-scores";
 
     scores.innerHTML = `
-        <p>کیفیت و دوام: <strong>${product.qualityScore}/۱۰</strong></p>
-        <p>بهره‌وری انرژی: <strong>${product.energyEfficiencyScore}/۱۰</strong></p>
-        <p>ارزش خرید: <strong>${product.valueScore}/۱۰</strong></p>
+        <p>کیفیت: ${starMarkup(product.qualityScore)} <small>${product.qualityScore}/۱۰</small></p>
+        <p>مصرف انرژی: <strong class="energy-class">${escapeHTML(getEnergyClass(product))}</strong></p>
+        <p>ارزش خرید: ${starMarkup(product.valueScore)} <small>${product.valueScore}/۱۰</small></p>
     `;
 
     const points = document.createElement("ul");
@@ -1067,6 +1070,22 @@ function selectProduct(product) {
 ========================================= */
 
 showAlternativesButton.addEventListener("click", renderAlternatives);
+$("increaseBudget").addEventListener("click", function () {
+    const totalIfSelected = pendingOverBudgetProduct
+        ? cart.filter(item => item.category !== pendingOverBudgetProduct.category).reduce((sum, item) => sum + item.price, 0) + pendingOverBudgetProduct.price
+        : calculateTotal();
+    const suggested = Math.max(totalIfSelected, initialBudget + 1000000);
+    const entered = prompt("بودجه جدید را به تومان وارد کن:", String(suggested));
+    if (entered === null) return;
+    const amount = parseMoney(entered);
+    if (!amount || amount < totalIfSelected) { alert("بودجه جدید باید حداقل برابر مجموع هزینه انتخاب‌ها باشد."); return; }
+    initialBudget = amount;
+    if (pendingOverBudgetProduct) addProductToCart(pendingOverBudgetProduct);
+    pendingOverBudgetProduct = null;
+    budgetWarning.hidden = true;
+    alternativesSection.hidden = true;
+    updateBudgetDashboard(); saveState();
+});
 
 cancelBudgetButton.addEventListener("click", function () {
     pendingOverBudgetProduct = null;
@@ -1155,6 +1174,7 @@ function addProductToCart(product) {
 
     updateBudgetDashboard();
     updateSelectedCardStyles();
+    saveState();
 }
 
 /* =========================================
@@ -1168,6 +1188,7 @@ function removeProduct(productId) {
 
     updateBudgetDashboard();
     updateSelectedCardStyles();
+    saveState();
 }
 
 /* =========================================
@@ -1260,6 +1281,28 @@ function updateSelectedCardStyles() {
    24. به‌روزرسانی داشبورد بودجه
 ========================================= */
 
+function renderStickyBudgetPanel(total, remaining, percentage) {
+    const setText = (id, value) => { const node = $(id); if (node) node.textContent = value; };
+    setText("stickyInitialBudget", formatPrice(initialBudget));
+    setText("stickyTotalCost", formatPrice(total));
+    setText("stickyRemainingBudget", formatPrice(remaining));
+    setText("stickyBudgetPercent", Math.round(percentage).toLocaleString("fa-IR") + "٪ مصرف بودجه");
+    const bar = $("stickyBudgetProgress");
+    if (bar) bar.style.width = percentage + "%";
+    const list = $("stickyCartItems");
+    if (list) {
+        list.replaceChildren();
+        if (!cart.length) { const empty=document.createElement("small"); empty.textContent="هنوز محصولی انتخاب نشده است."; list.appendChild(empty); }
+        cart.forEach(product => {
+            const row=document.createElement("div"); row.className="sticky-cart-row";
+            const label=document.createElement("span"); label.textContent=product.category+" · "+product.brand+" "+product.model;
+            const remove=document.createElement("button"); remove.type="button"; remove.textContent="×"; remove.title="حذف از سبد";
+            remove.addEventListener("click",()=>removeProduct(product.id));
+            row.append(label,remove); list.appendChild(row);
+        });
+    }
+}
+
 function updateBudgetDashboard() {
     const total = calculateTotal();
     const remaining = initialBudget - total;
@@ -1280,6 +1323,7 @@ function updateBudgetDashboard() {
         Math.round(percentage).toLocaleString("fa-IR") + "٪";
 
     budgetProgressBar.style.width = percentage + "%";
+    renderStickyBudgetPanel(total, remaining, percentage);
 
     if (total === 0) {
         budgetMessage.textContent =
@@ -1298,6 +1342,27 @@ function updateBudgetDashboard() {
 
     renderCart();
     renderExtraSuggestions();
+    const mobileDock = $("mobileBudgetDock");
+    if (mobileDock) mobileDock.hidden = !(initialBudget > 0);
+    const setMobile = (id, value) => { const node = $(id); if (node) node.textContent = value; };
+    setMobile("mobileRemainingBudget", formatPrice(remaining));
+    setMobile("mobileInitialBudget", formatPrice(initialBudget));
+    setMobile("mobileTotalCost", formatPrice(total));
+    const mobileBar = $("mobileBudgetProgress"); if (mobileBar) mobileBar.style.width = percentage + "%";
+    renderMobileCart();
+    saveState();
+}
+
+function renderMobileCart() {
+    const list = $("mobileCartItems"); if (!list) return;
+    list.replaceChildren();
+    if (!cart.length) { const empty = document.createElement("small"); empty.textContent = "هنوز محصولی انتخاب نشده است."; list.appendChild(empty); return; }
+    cart.forEach(product => {
+        const row = document.createElement("div"); row.className = "sticky-cart-row";
+        const label = document.createElement("span"); label.textContent = product.category + " · " + product.brand + " " + product.model;
+        const remove = document.createElement("button"); remove.type = "button"; remove.textContent = "×"; remove.addEventListener("click", () => removeProduct(product.id));
+        row.append(label, remove); list.appendChild(row);
+    });
 }
 
 /* =========================================
@@ -1306,80 +1371,40 @@ function updateBudgetDashboard() {
 
 function renderExtraSuggestions() {
     extraSuggestionsList.replaceChildren();
-
     const remaining = getRemainingBudget();
-
-    const unselectedCategories = Object.keys(categoryIcons).filter(
-        category =>
-            !selectedCategories.includes(category) &&
-            !cart.some(product => product.category === category)
+    const unselectedCategories = Object.keys(categoryIcons).filter(category =>
+        !selectedCategories.includes(category) && !cart.some(product => product.category === category)
     );
-
-    if (remaining <= 0 || unselectedCategories.length === 0) {
-        extraSuggestionsSection.hidden = true;
-        return;
-    }
-
-    let hasSuggestion = false;
+    if (unselectedCategories.length === 0) { extraSuggestionsSection.hidden = true; return; }
 
     unselectedCategories.forEach(category => {
-        const options = products
-            .filter(product =>
-                product.category === category &&
-                product.price <= remaining
-            )
-            .sort((a, b) => a.price - b.price);
-
-        if (options.length === 0) return;
-
-        hasSuggestion = true;
-
-        const product = options[0];
-
-        const card = document.createElement("article");
-        card.className = "extra-suggestion-card";
-
-        const title = document.createElement("h4");
-        title.textContent =
-            getProductIcon({ category }) + " " + category;
-
+        const options = products.filter(product => product.category === category).sort((a,b) => a.price - b.price);
+        if (!options.length) return;
+        const affordable = options.filter(product => product.price <= remaining);
+        const chosen = affordable.length ? affordable[0] : options[0];
+        const card = document.createElement("article"); card.className = "extra-suggestion-card";
+        const title = document.createElement("h4"); title.textContent = getProductIcon({category}) + " " + category;
+        const status = document.createElement("span"); status.className = affordable.length ? "budget-fit-badge" : "budget-over-badge";
+        status.textContent = affordable.length ? "دارای گزینه متناسب با بودجه" : "گزینه‌های این دسته بالاتر از بودجه باقی‌مانده‌اند";
         const description = document.createElement("p");
-        description.textContent =
-            "یک گزینه اقتصادی برای تکمیل خریدت: " +
-            product.brand + "، " + product.model;
-
-        const price = document.createElement("p");
-        price.textContent = formatPrice(product.price);
-
-        const button = document.createElement("button");
-        button.type = "button";
-        button.textContent = "افزودن به برنامه خرید";
-
-        button.addEventListener("click", function () {
-            selectedCategories.push(category);
-
-            categorySettings[category] = {
-                method: "price",
-                brand: "",
-                minPrice: "",
-                maxPrice: "",
-                priority: "value"
-            };
-
-            renderComparisons();
-            comparisonSection.hidden = false;
-
-            comparisonSection.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
+        description.textContent = affordable.length
+            ? `یک گزینه در محدوده بودجه: ${chosen.brand}، ${chosen.model}`
+            : `ارزان‌ترین گزینه این دسته: ${chosen.brand}، ${chosen.model}`;
+        const price = document.createElement("strong"); price.textContent = formatPrice(chosen.price);
+        const difference = document.createElement("small");
+        difference.textContent = chosen.price <= remaining
+            ? `پس از خرید، ${formatPrice(remaining - chosen.price)} باقی می‌ماند.`
+            : `برای انتخاب این گزینه ${formatPrice(chosen.price - remaining)} افزایش بودجه لازم است.`;
+        const button = document.createElement("button"); button.type = "button"; button.textContent = "مشاهده محصولات این دسته";
+        button.addEventListener("click", () => {
+            if (!selectedCategories.includes(category)) selectedCategories.push(category);
+            if (!categorySettings[category]) categorySettings[category] = {method:"price",brand:"",minPrice:"",maxPrice:"",priorities:["value"]};
+            renderComparisons(); comparisonSection.hidden = false; saveState();
+            comparisonSection.scrollIntoView({behavior:"smooth",block:"start"});
         });
-
-        card.append(title, description, price, button);
-        extraSuggestionsList.appendChild(card);
+        card.append(title,status,description,price,difference,button); extraSuggestionsList.appendChild(card);
     });
-
-    extraSuggestionsSection.hidden = !hasSuggestion;
+    extraSuggestionsSection.hidden = extraSuggestionsList.children.length === 0;
 }
 
 /* =========================================
@@ -1388,70 +1413,30 @@ function renderExtraSuggestions() {
 
 function showProductDetails(product) {
     detailsBody.replaceChildren();
-
-    const image = createProductVisual(product);
-
-    const title = document.createElement("h2");
-    title.textContent = product.name;
-
-    const brand = document.createElement("p");
-    brand.textContent =
-        "برند: " + product.brand + " | مدل: " + product.model;
-
-    const category = document.createElement("p");
-    category.textContent = "دسته: " + product.category;
-
-    const price = document.createElement("h3");
-    price.className = "detail-price";
-    price.textContent = formatPrice(product.price);
-
-    const description = document.createElement("p");
-    description.textContent = product.description;
-
-    const scores = document.createElement("p");
-    scores.textContent =
-        "کیفیت و دوام: " + product.qualityScore + "/۱۰" +
-        " | بهره‌وری انرژی: " + product.energyEfficiencyScore + "/۱۰" +
-        " | ارزش خرید: " + product.valueScore + "/۱۰";
-
-    const prosTitle = document.createElement("h3");
-    prosTitle.textContent = "مزایا";
-
-    const pros = document.createElement("ul");
-
-    (product.pros || []).forEach(text => {
-        const li = document.createElement("li");
-        li.textContent = text;
-        pros.appendChild(li);
-    });
-
-    const consTitle = document.createElement("h3");
-    consTitle.textContent = "معایب";
-
-    const cons = document.createElement("ul");
-
-    (product.cons || []).forEach(text => {
-        const li = document.createElement("li");
-        li.textContent = text;
-        cons.appendChild(li);
-    });
-
-    detailsBody.append(
-        image,
-        title,
-        brand,
-        category,
-        price,
-        description,
-        scores,
-        prosTitle,
-        pros,
-        consTitle,
-        cons
-    );
-
-    detailsModal.hidden = false;
-    document.body.style.overflow = "hidden";
+    const panel = document.createElement("div"); panel.className = "detail-layout";
+    const visual = document.createElement("div"); visual.className = "detail-visual"; visual.appendChild(createProductVisual(product));
+    const info = document.createElement("div"); info.className = "detail-info";
+    const title = document.createElement("h2"); title.textContent = product.name;
+    const brand = document.createElement("p"); brand.className = "detail-brand"; brand.textContent = `برند: ${product.brand} | مدل: ${product.model}`;
+    const category = document.createElement("p"); category.className = "detail-category"; category.textContent = `دسته‌بندی: ${product.category}`;
+    const price = document.createElement("h3"); price.className = "detail-price"; price.textContent = formatPrice(product.price);
+    const evaluations = document.createElement("div"); evaluations.className = "detail-evaluations";
+    evaluations.innerHTML = `<div><span>کیفیت</span>${starMarkup(product.qualityScore)} <small>${product.qualityScore}/۱۰</small></div><div><span>مصرف انرژی</span><strong class="energy-class">${escapeHTML(getEnergyClass(product))}</strong></div><div><span>ارزش خرید</span>${starMarkup(product.valueScore)} <small>${product.valueScore}/۱۰</small></div>`;
+    const description = document.createElement("p"); description.className = "detail-description"; description.textContent = product.description || "";
+    const specsTitle = document.createElement("h3"); specsTitle.textContent = "مشخصات فنی";
+    const specs = document.createElement("div"); specs.className = "detail-specs";
+    Object.entries(product.specifications || {}).forEach(([key,value]) => { const row=document.createElement("div"); row.innerHTML=`<span>${escapeHTML(key)}</span><strong>${escapeHTML(value)}</strong>`; specs.appendChild(row); });
+    const points = document.createElement("div"); points.className = "detail-points";
+    const prosBox=document.createElement("section"); prosBox.className="detail-pros"; prosBox.innerHTML="<h3>مزایا</h3>";
+    const pros=document.createElement("ul"); (product.pros||[]).forEach(t=>{const li=document.createElement("li");li.textContent=t;pros.appendChild(li)}); prosBox.appendChild(pros);
+    const consBox=document.createElement("section"); consBox.className="detail-cons"; consBox.innerHTML="<h3>معایب</h3>";
+    const cons=document.createElement("ul"); (product.cons||[]).forEach(t=>{const li=document.createElement("li");li.textContent=t;cons.appendChild(li)}); consBox.appendChild(cons);
+    points.append(prosBox,consBox);
+    info.append(title,brand,category,price,evaluations,description,specsTitle,specs);
+    visual.appendChild(points);
+    panel.append(visual,info); detailsBody.appendChild(panel);
+    if(product.isDemo){const note=document.createElement("p");note.className="demo-product-note";note.textContent=product.dataNotice||"اطلاعات این محصول نمونه آزمایشی است.";detailsBody.appendChild(note)}
+    detailsModal.hidden=false; document.body.style.overflow="hidden";
 }
 
 function hideDetails() {
@@ -1468,6 +1453,40 @@ detailsModal.addEventListener("click", function (event) {
     if (event.target === detailsModal) {
         hideDetails();
     }
+});
+
+/* =========================================
+   ذخیره وضعیت، ویرایش مشاوره و شروع دوباره
+========================================= */
+function saveState() {
+    if (!products.length) return;
+    const state = { initialBudget, selectedCategories, categorySettings, cartIds: cart.map(item => item.id), advisorBudget: budgetInput.value };
+    try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (error) { console.warn("ذخیره وضعیت ممکن نشد", error); }
+}
+
+function restoreStateAfterLoad() {
+    try {
+        const raw = localStorage.getItem(STATE_KEY); if (!raw) return;
+        const state = JSON.parse(raw);
+        initialBudget = Number(state.initialBudget) || 0;
+        selectedCategories = Array.isArray(state.selectedCategories) ? state.selectedCategories : [];
+        categorySettings = state.categorySettings && typeof state.categorySettings === "object" ? state.categorySettings : {};
+        cart = (state.cartIds || []).map(id => findProduct(id)).filter(Boolean);
+        if (state.advisorBudget) budgetInput.value = state.advisorBudget;
+        if (initialBudget > 0) { comparisonSection.hidden = false; budgetSection.hidden = false; renderComparisons(); updateBudgetDashboard(); }
+    } catch (error) { console.warn("بازیابی وضعیت قبلی انجام نشد", error); }
+}
+
+$("editAdvisor").addEventListener("click", () => { isEditingAdvisor = true; showAdvisor(); });
+$("mobileEditAdvisor").addEventListener("click", () => { isEditingAdvisor = true; showAdvisor(); });
+$("resetPlan").addEventListener("click", () => {
+    if (!confirm("با شروع دوباره، بودجه، انتخاب‌ها و اطلاعات مشاوره فعلی پاک می‌شوند. ادامه می‌دهی؟")) return;
+    initialBudget = 0; selectedCategories = []; categorySettings = {}; cart = []; pendingOverBudgetProduct = null; isEditingAdvisor = false;
+    advisorForm.reset(); budgetWords.textContent = ""; comparisonSection.hidden = true; budgetSection.hidden = true;
+    budgetWarning.hidden = true; alternativesSection.hidden = true; extraSuggestionsSection.hidden = true;
+    try { localStorage.removeItem(STATE_KEY); } catch (_) {}
+    $("mobileBudgetDock").hidden = true;
+    window.scrollTo({top:0, behavior:"smooth"});
 });
 
 /* =========================================
