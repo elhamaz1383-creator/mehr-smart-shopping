@@ -6,11 +6,19 @@
     <meta name="description" content="مهر؛ دستیار هوشمند خرید جهیزیه، مقایسه محصولات و مدیریت بودجه">
     <title>مهر | از مهر تا آغاز زندگی</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+    <meta name="theme-color" content="#0d2c4a">
+    <meta property="og:title" content="مهر | از مهر تا آغاز زندگی">
+    <meta property="og:description" content="مقایسه محصولات جهیزیه و مدیریت هوشمند بودجه">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d2c4a'/%3E%3Cpath d='M32 10l5 12 13-5-5 13 12 7-12 7 5 13-13-5-5 12-5-12-13 5 5-13-12-7 12-7-5-13 13 5z' fill='%23e3bd6a'/%3E%3C/svg%3E">
 </head>
 
 <body>
+    <a class="skip-link" href="#products">رفتن به محتوای اصلی</a>
 
     <header class="site-header">
         <a href="#home" class="brand">
@@ -49,19 +57,19 @@
                 </div>
 
                 <h1>
-                   از مهر
-                    <span>تا آغاز زندگی</span>
+                    <b class="hero-headline-first">مِهر؛ هوشمندانه انتخاب کن،</b>
+                    <span>با آرامش خانه‌ات را بساز.</span>
                 </h1>
 
                 <p>
-                    محصولات را مقایسه کن، انتخاب‌هایت را مدیریت کن
-                    و با توجه به بودجه‌ات بهترین تصمیم را بگیر.
+                    محصولات را با هم مقایسه کن، بودجه‌ات را مدیریت کن
+                    و برای خانه جدیدت آگاهانه‌تر تصمیم بگیر.
                 </p>
 
                 <div class="hero-actions">
                     <button type="button" class="button button-gold" id="startAdvisor">
-                        ساخت سبد خرید من
-                        <span>←</span>
+                        شروع مشاوره خرید
+                        <span aria-hidden="true">←</span>
                     </button>
 
                     <a href="#brand-values" class="button button-outline">
@@ -142,11 +150,18 @@
                 <span class="heading-decoration">✦</span>
             </div>
 
-            <div class="search-box">
-                <span class="search-icon">⌕</span>
-                <input type="search" id="searchInput"
-                    placeholder="جست‌وجوی نام محصول، برند یا مدل..."
-                    aria-label="جست‌وجوی محصولات">
+            <div class="search-panel">
+                <div class="search-box">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+                    <input type="search" id="searchInput"
+                        placeholder="نام محصول، برند، مدل یا دسته‌بندی را بنویس..."
+                        aria-label="جست‌وجوی محصولات" autocomplete="off">
+                    <button type="button" id="clearSearch" class="search-clear" aria-label="پاک کردن جست‌وجو" hidden>×</button>
+                </div>
+                <div class="search-meta">
+                    <span id="searchResultsCount">۶۰ محصول</span>
+                    <span>جست‌وجو در نام، برند، مدل و دسته‌بندی</span>
+                </div>
             </div>
 
             <div id="categoryQuickLinks" class="category-quick-links" aria-label="دسترسی سریع به دسته‌ها"></div>
@@ -182,6 +197,102 @@
                     <h4>انتخاب‌های فعلی</h4>
                     <div id="stickyCartItems" class="sticky-cart-items"><small>هنوز محصولی انتخاب نشده است.</small></div>
                     </details>
+
+                    <section class="budget-wallet" aria-label="کیف پول بودجه">
+                        <div class="wallet-illustration" aria-hidden="true">
+                            <span class="wallet-card-line"></span>
+                            <span class="wallet-clasp"></span>
+                            <span class="wallet-coin">م</span>
+                        </div>
+                        <div class="wallet-copy">
+                            <span>موجودی کیف پول</span>
+                            <strong id="walletRemaining">۰ تومان</strong>
+                            <div class="wallet-track"><span id="walletProgress"></span></div>
+                        </div>
+                    </section>
+
+                    <section class="mehr-scene" id="rugScenePanel" aria-label="صحنه آماده‌سازی خرید">
+                        <div class="scene-heading">
+                            <strong>خانه‌ات دارد شکل می‌گیرد</strong>
+                            <small>هر انتخابت روی فرش مِهر می‌نشیند.</small>
+                        </div>
+                        <div class="scene-stage" id="sceneStage">
+                            <div class="scene-sparkles" aria-hidden="true">✦　✧　✦</div>
+                            <div class="persian-rug" id="persianRug">
+                                <div class="rug-border">
+                                    <div class="rug-medallion" aria-hidden="true">✿</div>
+                                    <div class="rug-products" id="rugProducts"></div>
+                                </div>
+                            </div>
+                            <p class="rug-empty-label" id="rugEmptyLabel">با انتخاب محصولات، آن‌ها را اینجا می‌بینی.</p>
+
+                            <div class="scene-workers" id="sceneWorkers" aria-hidden="true">
+                                <svg viewBox="0 0 70 112" class="worker worker-one">
+                                    <circle cx="36" cy="19" r="11" fill="#d9a77e"/>
+                                    <path d="M22 18 Q24 3 38 5 Q50 7 50 18 Z" fill="#e6b94e" stroke="#9b7428" stroke-width="2"/>
+                                    <path d="M20 43 Q35 32 51 43 L59 81 L43 88 L38 67 L31 88 L14 81 Z" fill="#286b8b" stroke="#17435f" stroke-width="2"/>
+                                    <path d="M23 45 L10 70 M49 45 L60 65" fill="none" stroke="#d9a77e" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M25 83 L21 105 M46 83 L50 105" stroke="#334b5b" stroke-width="9" stroke-linecap="round"/>
+                                    <path d="M26 50 L44 50 L48 69 L24 69 Z" fill="#e8c15e" opacity=".95"/>
+                                </svg>
+                                <svg viewBox="0 0 70 112" class="worker worker-two">
+                                    <circle cx="36" cy="19" r="11" fill="#e2b38b"/>
+                                    <path d="M22 18 Q24 3 38 5 Q50 7 50 18 Z" fill="#e7bd59" stroke="#9b7428" stroke-width="2"/>
+                                    <path d="M20 43 Q35 32 51 43 L59 81 L43 88 L38 67 L31 88 L14 81 Z" fill="#4c8b70" stroke="#28634d" stroke-width="2"/>
+                                    <path d="M23 45 L10 70 M49 45 L60 65" fill="none" stroke="#e2b38b" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M25 83 L21 105 M46 83 L50 105" stroke="#334b5b" stroke-width="9" stroke-linecap="round"/>
+                                    <path d="M25 50 L45 50 L48 69 L24 69 Z" fill="#e7bd59"/>
+                                </svg>
+                            </div>
+
+                            <div class="delivery-truck" id="deliveryTruck" aria-hidden="true">
+                                <div class="truck-cargo" id="truckCargo"></div>
+                                <svg viewBox="0 0 440 190" class="nissan-truck-art" role="img" aria-label="وانت آبی باربری">
+                                    <defs>
+                                        <linearGradient id="truckBlue" x1="0" y1="0" x2="0.9" y2="1">
+                                            <stop offset="0" stop-color="#6fc0e7"/>
+                                            <stop offset=".48" stop-color="#2e86b9"/>
+                                            <stop offset="1" stop-color="#15537f"/>
+                                        </linearGradient>
+                                        <linearGradient id="truckGlass" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0" stop-color="#e8f8ff"/>
+                                            <stop offset="1" stop-color="#82b8d2"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <ellipse cx="220" cy="166" rx="199" ry="13" fill="#18384b" opacity=".16"/>
+                                    <path d="M25 65 H208 V139 H25 Q15 139 15 128 V78 Q15 65 25 65 Z" fill="url(#truckBlue)" stroke="#174b70" stroke-width="5"/>
+                                    <path d="M31 74 H197 V130 H31 Z" fill="#70b6d9" stroke="#d2efff" stroke-width="3"/>
+                                    <path d="M199 62 L245 28 H333 Q353 28 365 47 L402 98 V139 H197 Z" fill="url(#truckBlue)" stroke="#174b70" stroke-width="5"/>
+                                    <path d="M254 39 H326 Q340 39 349 53 L370 85 H248 Z" fill="url(#truckGlass)" stroke="#174b70" stroke-width="4"/>
+                                    <path d="M246 39 V87 H214 V72 Z" fill="#bfe5f5" stroke="#174b70" stroke-width="3"/>
+                                    <path d="M18 105 H31 V129 H18 Q10 129 10 119 V114 Q10 105 18 105 Z" fill="#f4d989" stroke="#174b70" stroke-width="3"/>
+                                    <path d="M364 110 H402 V130 H364 Z" fill="#dceaf0" stroke="#174b70" stroke-width="3"/>
+                                    <path d="M197 138 H405 V149 H197 Z" fill="#174b70"/>
+                                    <path d="M32 92 H195" stroke="#d7f0ff" stroke-width="3" opacity=".8"/>
+                                    <path d="M280 107 H337" stroke="#d7f0ff" stroke-width="3" opacity=".65"/>
+                                    <path d="M90 69 V135 M174 69 V135" stroke="#174b70" stroke-width="2" opacity=".55"/>
+                                    <g fill="#172d3a" stroke="#d9e3e8" stroke-width="6">
+                                        <circle cx="104" cy="145" r="25"/><circle cx="332" cy="145" r="25"/>
+                                    </g>
+                                    <g fill="#a9b8c2" stroke="#405563" stroke-width="3">
+                                        <circle cx="104" cy="145" r="11"/><circle cx="332" cy="145" r="11"/>
+                                    </g>
+                                    <circle cx="104" cy="145" r="4" fill="#eef4f7"/><circle cx="332" cy="145" r="4" fill="#eef4f7"/>
+                                    <path d="M388 104 Q406 106 415 119 L415 130 H398" fill="#e8f4fa" stroke="#174b70" stroke-width="4"/>
+                                    <text x="286" y="100" font-size="13" font-weight="800" fill="#174b70" text-anchor="middle">NISSAN</text>
+                                    <path d="M206 93 H237 V130 H206 Z" fill="#1c5d89" stroke="#174b70" stroke-width="2"/>
+                                    <circle cx="221" cy="110" r="9" fill="none" stroke="#d5ecf8" stroke-width="2"/>
+                                </svg>
+                            </div>
+
+                            <div class="scene-fireworks" id="sceneFireworks" aria-hidden="true"></div>
+                        </div>
+                        <p class="scene-success" id="sceneSuccess" role="status" hidden>خریدت مبارک! خانه‌ات با انتخاب‌های مِهر آماده‌تر شده است.</p>
+                        <div class="scene-actions">
+                            <button type="button" class="button button-gold scene-confirm" id="confirmPurchase" disabled>تأیید نهایی خرید</button>
+                            <button type="button" class="button button-light scene-skip" id="skipCelebration" hidden>پایان انیمیشن</button>
+                        </div>
+                    </section>
                 </aside>
             </div>
         </section>
@@ -251,6 +362,14 @@
                     <button type="button" id="showAlternatives" class="button button-gold">مشاهده گزینه‌های ارزان‌تر</button>
                     <button type="button" id="cancelBudgetIncrease" class="button button-light">فعلاً نه</button>
                 </div>
+                <div class="budget-increase-editor" id="budgetIncreaseEditor" hidden>
+                    <label for="budgetIncreaseInput">بودجه جدید (تومان)</label>
+                    <div class="budget-increase-controls">
+                        <input type="text" inputmode="numeric" id="budgetIncreaseInput" placeholder="مبلغ جدید را وارد کن">
+                        <button type="button" class="button button-primary" id="applyBudgetIncrease">ثبت بودجه جدید</button>
+                    </div>
+                    <small id="budgetIncreaseHint">بودجه جدید باید از مجموع هزینه‌های موردنظر کمتر نباشد.</small>
+                </div>
             </div>
 
             <div id="alternativesSection" class="alternatives-section" hidden>
@@ -276,10 +395,12 @@
             </div>
 
             <div class="final-summary" id="finalSummary">
-                <span>مجموع هزینه سبد خرید</span>
+                <span>خلاصه نهایی خرید</span>
                 <strong id="finalTotal">۰ تومان</strong>
+                <p id="finalCount">۰ محصول انتخاب شده است.</p>
                 <p id="finalRemaining">بودجه باقی‌مانده: ۰ تومان</p>
             </div>
+            <div id="mobileSceneMount" class="mobile-scene-mount" aria-live="polite"></div>
         </section>
 
         <section class="advisor-modal" id="advisorModal" hidden>
@@ -346,6 +467,10 @@
             <div class="mobile-budget-content">
                 <div class="sticky-budget-stat"><span>بودجه اولیه</span><strong id="mobileInitialBudget">۰ تومان</strong></div>
                 <div class="sticky-budget-stat"><span>هزینه انتخاب‌ها</span><strong id="mobileTotalCost">۰ تومان</strong></div>
+                <div class="budget-wallet mobile-wallet" aria-label="کیف پول بودجه">
+                    <div class="wallet-illustration" aria-hidden="true"><span class="wallet-card-line"></span><span class="wallet-clasp"></span><span class="wallet-coin">م</span></div>
+                    <div class="wallet-copy"><span>موجودی کیف پول</span><strong id="mobileWalletRemaining">۰ تومان</strong><div class="wallet-track"><span id="mobileWalletProgress"></span></div></div>
+                </div>
                 <div class="progress-track"><div id="mobileBudgetProgress" class="progress-fill"></div></div>
                 <div id="mobileCartItems" class="sticky-cart-items"></div>
                 <button type="button" class="button button-outline" id="mobileEditAdvisor">ویرایش مشاوره</button>

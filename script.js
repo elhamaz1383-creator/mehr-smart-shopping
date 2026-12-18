@@ -130,6 +130,67 @@ function getProductIcon(product) {
 }
 
 /* =========================================
+   آیکون‌های بامزه‌ی دسته‌ها (SVG)
+========================================= */
+
+function cuteFace(x, y) {
+    return `<circle cx="${x - 5}" cy="${y}" r="2.2" fill="#0d2c4a"/><circle cx="${x + 5}" cy="${y}" r="2.2" fill="#0d2c4a"/>` +
+        `<path d="M${x - 3.5} ${y + 4.5} q3.5 3.6 7 0" fill="none" stroke="#0d2c4a" stroke-width="1.8" stroke-linecap="round"/>` +
+        `<circle cx="${x - 9}" cy="${y + 4}" r="2.4" fill="#ff9fa8" opacity=".75"/><circle cx="${x + 9}" cy="${y + 4}" r="2.4" fill="#ff9fa8" opacity=".75"/>`;
+}
+
+const CUTE_ICONS = {
+    "یخچال": `<rect x="15" y="5" width="34" height="54" rx="9" fill="#d9f0f5" stroke="#14406a" stroke-width="3"/>
+        <path d="M15 23h34" stroke="#14406a" stroke-width="3"/><rect x="41" y="11" width="3.5" height="7" rx="1.7" fill="#1b7f8e"/>
+        <rect x="41" y="29" width="3.5" height="10" rx="1.7" fill="#1b7f8e"/>${cuteFace(30, 38)}
+        <path d="M22 59v3M42 59v3" stroke="#14406a" stroke-width="3" stroke-linecap="round"/>`,
+    "لباسشویی": `<rect x="10" y="6" width="44" height="52" rx="9" fill="#e6ecfb" stroke="#14406a" stroke-width="3"/>
+        <path d="M10 20h44" stroke="#14406a" stroke-width="3"/><circle cx="19" cy="13" r="2.4" fill="#e3bd6a"/><circle cx="27" cy="13" r="2.4" fill="#1b7f8e"/>
+        <circle cx="32" cy="39" r="15" fill="#bfe5f1" stroke="#14406a" stroke-width="3"/>${cuteFace(32, 36)}
+        <circle cx="45" cy="30" r="2" fill="#fff" opacity=".9"/><circle cx="21" cy="47" r="1.6" fill="#fff" opacity=".9"/>`,
+    "اجاق گاز": `<rect x="7" y="22" width="50" height="35" rx="8" fill="#fbe9c6" stroke="#14406a" stroke-width="3"/>
+        <ellipse cx="19" cy="15" rx="8" ry="3.5" fill="#5a6b78"/><ellipse cx="45" cy="15" rx="8" ry="3.5" fill="#5a6b78"/>
+        <path d="M19 12c-2-3 2-4 0-7M45 12c-2-3 2-4 0-7" fill="none" stroke="#e8924a" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="16" cy="28" r="2.2" fill="#14406a"/><circle cx="26" cy="28" r="2.2" fill="#14406a"/><circle cx="38" cy="28" r="2.2" fill="#14406a"/><circle cx="48" cy="28" r="2.2" fill="#14406a"/>
+        <rect x="13" y="34" width="38" height="18" rx="5" fill="#fff8e8" stroke="#14406a" stroke-width="2.5"/>${cuteFace(32, 42)}`,
+    "جاروبرقی": `<ellipse cx="27" cy="44" rx="19" ry="14" fill="#ffd9a8" stroke="#14406a" stroke-width="3"/>
+        <circle cx="16" cy="56" r="5" fill="#5a6b78" stroke="#14406a" stroke-width="2"/><circle cx="40" cy="56" r="5" fill="#5a6b78" stroke="#14406a" stroke-width="2"/>
+        <path d="M38 36c8-4 12-10 10-20 0-6 4-9 9-8" fill="none" stroke="#14406a" stroke-width="4" stroke-linecap="round"/>
+        <rect x="52" y="4" width="9" height="7" rx="2" fill="#1b7f8e" stroke="#14406a" stroke-width="2"/>${cuteFace(26, 42)}`,
+    "ظرفشویی": `<rect x="9" y="6" width="46" height="52" rx="9" fill="#dff3ea" stroke="#14406a" stroke-width="3"/>
+        <path d="M9 19h46" stroke="#14406a" stroke-width="3"/><circle cx="18" cy="12.5" r="2.3" fill="#1b7f8e"/><circle cx="26" cy="12.5" r="2.3" fill="#e3bd6a"/><circle cx="34" cy="12.5" r="2.3" fill="#1b7f8e"/>
+        <rect x="15" y="25" width="34" height="27" rx="6" fill="#fff" stroke="#14406a" stroke-width="2.5"/>${cuteFace(32, 37)}
+        <circle cx="46" cy="29" r="2" fill="#9fd6e6"/><circle cx="19" cy="48" r="1.8" fill="#9fd6e6"/>`,
+    "مایکروویو": `<rect x="5" y="15" width="54" height="35" rx="8" fill="#fde3c8" stroke="#14406a" stroke-width="3"/>
+        <rect x="11" y="21" width="30" height="23" rx="5" fill="#cfeaf5" stroke="#14406a" stroke-width="2.5"/>${cuteFace(26, 31)}
+        <circle cx="50" cy="26" r="3" fill="#14406a"/><circle cx="50" cy="35" r="3" fill="#e3bd6a"/><rect x="47" y="41" width="6" height="3" rx="1.5" fill="#1b7f8e"/>
+        <path d="M12 50v4M52 50v4" stroke="#14406a" stroke-width="3" stroke-linecap="round"/>`
+};
+
+function cuteIcon(category) {
+    const body = CUTE_ICONS[category] ||
+        `<rect x="10" y="22" width="44" height="34" rx="6" fill="#f6edda" stroke="#14406a" stroke-width="3"/><path d="M6 26L32 6l26 20" fill="none" stroke="#14406a" stroke-width="3" stroke-linejoin="round"/>${cuteFace(32, 40)}`;
+    return `<svg class="cute-svg" viewBox="0 0 64 64" role="img" aria-label="${escapeHTML(category || "محصول")}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+}
+
+/* پیام کوتاه تأیید (toast) */
+function showToast(message) {
+    let host = document.getElementById("toastHost");
+    if (!host) {
+        host = document.createElement("div");
+        host.id = "toastHost";
+        host.setAttribute("role", "status");
+        host.setAttribute("aria-live", "polite");
+        document.body.appendChild(host);
+    }
+    const toast = document.createElement("div");
+    toast.className = "toast";
+    toast.textContent = message;
+    host.appendChild(toast);
+    setTimeout(() => toast.remove(), 2600);
+}
+
+/* =========================================
    4. تبدیل عدد به حروف فارسی
 ========================================= */
 
@@ -229,8 +290,10 @@ async function loadProducts() {
         if (stickyDetails && window.matchMedia("(min-width: 761px)").matches) stickyDetails.open = true;
 
         displayProducts(products);
+        updateSearchSummary(products.length);
         buildCategoryNavigation();
         restoreStateAfterLoad();
+        moveSceneToResponsiveLocation();
 
     } catch (error) {
         console.error("خطا در دریافت محصولات از دیتابیس:", error);
@@ -255,7 +318,7 @@ function createProductVisual(product) {
     wrapper.className = "image-wrap";
     const fallback = document.createElement("div");
     fallback.className = "product-icon";
-    fallback.textContent = getProductIcon(product);
+    fallback.innerHTML = cuteIcon(product.category);
     if (!product.image) { wrapper.appendChild(fallback); return wrapper; }
     const image = document.createElement("img");
     image.className = "product-image";
@@ -297,7 +360,7 @@ function displayProducts(items) {
         const heading = document.createElement("div");
         heading.className = "catalog-category-heading";
         const title = document.createElement("h3");
-        title.textContent = getProductIcon({category}) + " " + category;
+        title.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span><span>${escapeHTML(category)}</span>`;
         const count = document.createElement("span");
         count.textContent = categoryItems.length.toLocaleString("fa-IR") + " محصول";
         heading.append(title, count);
@@ -327,10 +390,15 @@ function buildCategoryNavigation() {
     dropdown.replaceChildren(); quickLinks.replaceChildren();
     categories.forEach(category => {
         const target = "#catalog-" + safeName(category);
-        const link = document.createElement("a"); link.href = target; link.textContent = getProductIcon({category}) + " " + category;
+        const link = document.createElement("a");
+        link.href = target;
+        link.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span><span>${escapeHTML(category)}</span>`;
         link.addEventListener("click", () => { dropdown.hidden = true; $("productsNavToggle").setAttribute("aria-expanded", "false"); });
         dropdown.appendChild(link);
-        const chip = document.createElement("a"); chip.href = target; chip.textContent = category; quickLinks.appendChild(chip);
+        const chip = document.createElement("a");
+        chip.href = target;
+        chip.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span><span>${escapeHTML(category)}</span>`;
+        quickLinks.appendChild(chip);
     });
 }
 
@@ -346,6 +414,15 @@ document.addEventListener("click", event => {
    8. جست‌وجوی عمومی کاتالوگ
 ========================================= */
 
+function updateSearchSummary(visibleCount) {
+    const count = $("searchResultsCount");
+    const clear = $("clearSearch");
+    if (count) {
+        count.textContent = `${Number(visibleCount).toLocaleString("fa-IR")} محصول`;
+    }
+    if (clear) clear.hidden = !searchInput.value.trim();
+}
+
 searchInput.addEventListener("input", function () {
     currentSearchQuery = normalizeText(searchInput.value);
 
@@ -359,6 +436,15 @@ searchInput.addEventListener("input", function () {
     });
 
     displayProducts(filtered);
+    updateSearchSummary(filtered.length);
+});
+
+$("clearSearch").addEventListener("click", () => {
+    searchInput.value = "";
+    currentSearchQuery = "";
+    displayProducts(products);
+    updateSearchSummary(products.length);
+    searchInput.focus();
 });
 
 /* =========================================
@@ -368,6 +454,7 @@ searchInput.addEventListener("input", function () {
 function showAdvisor() {
     if (initialBudget > 0) isEditingAdvisor = true;
     advisorModal.hidden = false;
+    document.body.classList.add("modal-open");
     document.body.style.overflow = "hidden";
     if (initialBudget > 0 && !budgetInput.value) budgetInput.value = formatInputMoney(initialBudget);
     renderCategorySettings();
@@ -384,7 +471,10 @@ function showAdvisor() {
 
 function hideAdvisor() {
     advisorModal.hidden = true;
-    document.body.style.overflow = "";
+    if (detailsModal.hidden) {
+        document.body.classList.remove("modal-open");
+        document.body.style.overflow = "";
+    }
 }
 
 $("openAdvisor").addEventListener("click", showAdvisor);
@@ -466,7 +556,7 @@ function renderCategorySettings() {
 
         const title = document.createElement("div");
         title.className = "category-setting-title";
-        title.textContent = getProductIcon({ category }) + " " + category;
+        title.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span> ${escapeHTML(category)}`;
 
         const methodOptions = document.createElement("div");
         methodOptions.className = "method-options";
@@ -716,7 +806,7 @@ function escapeHTML(value) {
 
 
 function getEnergyClass(product) {
-    return product.energyClass || ({10:"A+++",9:"A++",8:"A+",7:"A",6:"B",5:"C",4:"D"}[Number(product.energyEfficiencyScore)] || "—");
+    return String(product?.energyClass || "ثبت نشده").trim();
 }
 function starMarkup(score) {
     const count = Math.max(0, Math.min(5, Math.round(Number(score || 0) / 2)));
@@ -874,6 +964,15 @@ advisorForm.addEventListener("submit", function (event) {
     comparisonSection.hidden = false;
     budgetSection.hidden = false;
 
+    if (calculateTotal() > initialBudget) {
+        pendingOverBudgetProduct = null;
+        budgetWarningText.textContent = `بودجه جدید (${formatPrice(initialBudget)}) از مجموع انتخاب‌های فعلی (${formatPrice(calculateTotal())}) کمتر است. هیچ محصولی از سبد حذف نشده؛ می‌توانی بودجه را افزایش بدهی یا بعداً انتخاب‌ها را تغییر بدهی.`;
+        budgetWarning.hidden = false;
+        $("budgetIncreaseEditor").hidden = true;
+    } else {
+        budgetWarning.hidden = true;
+    }
+
     hideAdvisor();
     saveState();
 
@@ -897,8 +996,7 @@ function renderComparisons() {
         group.className = "comparison-group";
 
         const heading = document.createElement("h3");
-        heading.textContent =
-            getProductIcon({ category }) + " مقایسه " + category;
+        heading.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span><span>مقایسه ${escapeHTML(category)}</span>`;
 
         const methodInfo = document.createElement("p");
         methodInfo.className = "field-hint";
@@ -1048,6 +1146,7 @@ function selectProduct(product) {
             "می‌توانی گزینه‌های ارزان‌تر را بررسی کنی.";
 
         budgetWarning.hidden = false;
+        $("budgetIncreaseEditor").hidden = true;
         alternativesSection.hidden = true;
 
         budgetWarning.scrollIntoView({
@@ -1061,6 +1160,7 @@ function selectProduct(product) {
     addProductToCart(product);
 
     budgetWarning.hidden = true;
+    $("budgetIncreaseEditor").hidden = true;
     alternativesSection.hidden = true;
     pendingOverBudgetProduct = null;
 }
@@ -1071,25 +1171,51 @@ function selectProduct(product) {
 
 showAlternativesButton.addEventListener("click", renderAlternatives);
 $("increaseBudget").addEventListener("click", function () {
-    const totalIfSelected = pendingOverBudgetProduct
-        ? cart.filter(item => item.category !== pendingOverBudgetProduct.category).reduce((sum, item) => sum + item.price, 0) + pendingOverBudgetProduct.price
+    const editor = $("budgetIncreaseEditor");
+    const input = $("budgetIncreaseInput");
+    const minimum = pendingOverBudgetProduct
+        ? cart.filter(item => item.category !== pendingOverBudgetProduct.category)
+            .reduce((sum, item) => sum + item.price, 0) + pendingOverBudgetProduct.price
         : calculateTotal();
-    const suggested = Math.max(totalIfSelected, initialBudget + 1000000);
-    const entered = prompt("بودجه جدید را به تومان وارد کن:", String(suggested));
-    if (entered === null) return;
-    const amount = parseMoney(entered);
-    if (!amount || amount < totalIfSelected) { alert("بودجه جدید باید حداقل برابر مجموع هزینه انتخاب‌ها باشد."); return; }
+    const suggested = Math.max(minimum, initialBudget + 1000000);
+    input.value = formatInputMoney(suggested);
+    $("budgetIncreaseHint").textContent = `حداقل بودجه لازم: ${formatPrice(minimum)}؛ پس از ثبت، انتخاب‌های فعلی حفظ می‌شوند.`;
+    editor.hidden = false;
+    input.focus();
+    input.select();
+});
+
+$("applyBudgetIncrease").addEventListener("click", function () {
+    const amount = parseMoney($("budgetIncreaseInput").value);
+    const minimum = pendingOverBudgetProduct
+        ? cart.filter(item => item.category !== pendingOverBudgetProduct.category)
+            .reduce((sum, item) => sum + item.price, 0) + pendingOverBudgetProduct.price
+        : calculateTotal();
+
+    if (!amount || amount < minimum) {
+        $("budgetIncreaseHint").textContent = `مبلغ واردشده کافی نیست. حداقل مبلغ لازم ${formatPrice(minimum)} است.`;
+        $("budgetIncreaseInput").focus();
+        return;
+    }
+
     initialBudget = amount;
     if (pendingOverBudgetProduct) addProductToCart(pendingOverBudgetProduct);
     pendingOverBudgetProduct = null;
+    $("budgetIncreaseEditor").hidden = true;
     budgetWarning.hidden = true;
     alternativesSection.hidden = true;
-    updateBudgetDashboard(); saveState();
+    updateBudgetDashboard();
+    saveState();
+});
+
+$("budgetIncreaseInput").addEventListener("input", event => {
+    event.target.value = formatInputMoney(parseMoney(event.target.value));
 });
 
 cancelBudgetButton.addEventListener("click", function () {
     pendingOverBudgetProduct = null;
     budgetWarning.hidden = true;
+    $("budgetIncreaseEditor").hidden = true;
 });
 
 function renderAlternatives() {
@@ -1166,11 +1292,13 @@ function renderAlternatives() {
 ========================================= */
 
 function addProductToCart(product) {
+    if (purchaseCompleted || sceneIsAnimating) resetPurchaseScene();
     cart = cart.filter(
         item => item.category !== product.category
     );
 
     cart.push(product);
+    showToast("«" + product.brand + " " + product.model + "» به سبد اضافه شد");
 
     updateBudgetDashboard();
     updateSelectedCardStyles();
@@ -1182,6 +1310,7 @@ function addProductToCart(product) {
 ========================================= */
 
 function removeProduct(productId) {
+    if (purchaseCompleted || sceneIsAnimating) resetPurchaseScene();
     cart = cart.filter(
         item => item.id !== Number(productId)
     );
@@ -1314,6 +1443,8 @@ function updateBudgetDashboard() {
     finalTotal.textContent = formatPrice(total);
     finalRemaining.textContent =
         "بودجه باقی‌مانده: " + formatPrice(remaining);
+    const finalCount = $("finalCount");
+    if (finalCount) finalCount.textContent = `${cart.length.toLocaleString("fa-IR")} محصول انتخاب شده است.`;
 
     const percentage = initialBudget > 0
         ? Math.min((total / initialBudget) * 100, 100)
@@ -1342,6 +1473,7 @@ function updateBudgetDashboard() {
 
     renderCart();
     renderExtraSuggestions();
+    renderPurchaseScene();
     const mobileDock = $("mobileBudgetDock");
     if (mobileDock) mobileDock.hidden = !(initialBudget > 0);
     const setMobile = (id, value) => { const node = $(id); if (node) node.textContent = value; };
@@ -1383,7 +1515,7 @@ function renderExtraSuggestions() {
         const affordable = options.filter(product => product.price <= remaining);
         const chosen = affordable.length ? affordable[0] : options[0];
         const card = document.createElement("article"); card.className = "extra-suggestion-card";
-        const title = document.createElement("h4"); title.textContent = getProductIcon({category}) + " " + category;
+        const title = document.createElement("h4"); title.innerHTML = `<span class="category-emoji-3d" aria-hidden="true">${cuteIcon(category)}</span> ${escapeHTML(category)}`;
         const status = document.createElement("span"); status.className = affordable.length ? "budget-fit-badge" : "budget-over-badge";
         status.textContent = affordable.length ? "دارای گزینه متناسب با بودجه" : "گزینه‌های این دسته بالاتر از بودجه باقی‌مانده‌اند";
         const description = document.createElement("p");
@@ -1436,13 +1568,16 @@ function showProductDetails(product) {
     visual.appendChild(points);
     panel.append(visual,info); detailsBody.appendChild(panel);
     if(product.isDemo){const note=document.createElement("p");note.className="demo-product-note";note.textContent=product.dataNotice||"اطلاعات این محصول نمونه آزمایشی است.";detailsBody.appendChild(note)}
-    detailsModal.hidden=false; document.body.style.overflow="hidden";
+    detailsModal.hidden=false;
+    document.body.classList.add("modal-open");
+    document.body.style.overflow="hidden";
 }
 
 function hideDetails() {
     detailsModal.hidden = true;
 
     if (advisorModal.hidden) {
+        document.body.classList.remove("modal-open");
         document.body.style.overflow = "";
     }
 }
@@ -1482,10 +1617,24 @@ $("mobileEditAdvisor").addEventListener("click", () => { isEditingAdvisor = true
 $("resetPlan").addEventListener("click", () => {
     if (!confirm("با شروع دوباره، بودجه، انتخاب‌ها و اطلاعات مشاوره فعلی پاک می‌شوند. ادامه می‌دهی؟")) return;
     initialBudget = 0; selectedCategories = []; categorySettings = {}; cart = []; pendingOverBudgetProduct = null; isEditingAdvisor = false;
-    advisorForm.reset(); budgetWords.textContent = ""; comparisonSection.hidden = true; budgetSection.hidden = true;
-    budgetWarning.hidden = true; alternativesSection.hidden = true; extraSuggestionsSection.hidden = true;
+    advisorForm.reset();
+    budgetInput.value = "";
+    budgetWords.textContent = "";
+    comparisonSection.hidden = true;
+    budgetSection.hidden = true;
+    budgetWarning.hidden = true;
+    $("budgetIncreaseEditor").hidden = true;
+    alternativesSection.hidden = true;
+    extraSuggestionsSection.hidden = true;
+    searchInput.value = "";
+    currentSearchQuery = "";
+    displayProducts(products);
+    updateSearchSummary(products.length);
+    resetPurchaseScene();
     try { localStorage.removeItem(STATE_KEY); } catch (_) {}
     $("mobileBudgetDock").hidden = true;
+    const mobileDetails = $("mobileBudgetDetails");
+    if (mobileDetails) mobileDetails.open = false;
     window.scrollTo({top:0, behavior:"smooth"});
 });
 
@@ -1493,4 +1642,170 @@ $("resetPlan").addEventListener("click", () => {
    27. اجرای اولیه برنامه
 ========================================= */
 
+document.querySelectorAll("[data-cute]").forEach(node => { node.innerHTML = cuteIcon(node.dataset.cute); });
+
 loadProducts();
+
+/* =========================================
+   28. خانه‌ی مهر (جایگزین کیف پول و فرش)
+========================================= */
+let purchaseAnimationTimer = null;
+let purchaseCompleted = false;
+let sceneIsAnimating = false;
+
+function renderPurchaseScene() {
+    const rooms = $("homeRooms");
+    if (!rooms) return;
+
+    const total = calculateTotal();
+    const remaining = initialBudget - total;
+    const panel = $("rugScenePanel");
+
+    if (panel) panel.classList.toggle("is-over-budget", remaining < 0);
+
+    const filledCount = selectedCategories.filter(category => cart.some(item => item.category === category)).length;
+    const progress = $("homeProgress");
+    if (progress) {
+        progress.textContent = selectedCategories.length
+            ? `${filledCount.toLocaleString("fa-IR")} از ${selectedCategories.length.toLocaleString("fa-IR")} بخش خانه کامل شد`
+            : "";
+    }
+
+    const tip = $("homeTip");
+    if (tip) {
+        if (!cart.length) {
+            tip.textContent = "اولین محصول را انتخاب کن تا خانه‌ات شکل بگیرد.";
+        } else if (remaining < 0) {
+            tip.textContent = `${formatPrice(-remaining)} از بودجه بیشتر شده است؛ یکی از مدل‌ها را ارزان‌تر انتخاب کن.`;
+        } else {
+            const top = cart.reduce((a, b) => (b.price > a.price ? b : a));
+            const percent = initialBudget > 0 ? Math.round((top.price / initialBudget) * 100) : 0;
+            tip.textContent = `بیشترین سهم بودجه برای ${top.category} است (${percent.toLocaleString("fa-IR")}٪ از کل بودجه).`;
+        }
+    }
+
+    if (!sceneIsAnimating && !purchaseCompleted) {
+        const confirmButton = $("confirmPurchase");
+        const blocked = cart.length === 0 || remaining < 0;
+
+        if (confirmButton) {
+            confirmButton.disabled = blocked;
+            confirmButton.textContent = cart.length === 0
+                ? "ابتدا محصولی انتخاب کن"
+                : remaining < 0
+                    ? "ابتدا بودجه را اصلاح کن"
+                    : `تأیید نهایی خرید · ${cart.length.toLocaleString("fa-IR")} محصول`;
+        }
+
+        const success = $("sceneSuccess");
+        if (success) success.hidden = true;
+    }
+
+    rooms.replaceChildren();
+
+    selectedCategories.forEach(category => {
+        const item = cart.find(product => product.category === category);
+        const share = item && total > 0 ? Math.round((item.price / total) * 100) : 0;
+
+        const slot = document.createElement("div");
+        slot.className = "home-slot" + (item ? " is-filled" : "");
+        slot.innerHTML = `
+            <span class="home-slot-icon">${cuteIcon(category)}</span>
+            <strong>${escapeHTML(category)}</strong>
+            <small>${item ? escapeHTML(item.brand) + " | " + formatPrice(item.price) : "هنوز انتخاب نشده"}</small>
+            <span class="home-slot-bar" title="سهم از هزینه سبد"><i style="width:${share}%"></i></span>`;
+
+        rooms.appendChild(slot);
+    });
+}
+
+function createConfetti() {
+    const host = $("homeConfetti");
+    if (!host) return;
+
+    host.replaceChildren();
+    const colors = ["#e3bd6a", "#1b7f8e", "#0d2c4a", "#ff9fa8", "#9fd6e6"];
+
+    for (let i = 0; i < 36; i += 1) {
+        const piece = document.createElement("span");
+        piece.style.setProperty("--x", `${Math.random() * 100}%`);
+        piece.style.setProperty("--delay", `${Math.random() * 0.8}s`);
+        piece.style.setProperty("--drift", `${(Math.random() - 0.5) * 60}px`);
+        piece.style.background = colors[i % colors.length];
+        host.appendChild(piece);
+    }
+}
+
+function startPurchaseCelebration() {
+    if (!cart.length || sceneIsAnimating || purchaseCompleted) return;
+
+    sceneIsAnimating = true;
+
+    const panel = $("rugScenePanel");
+    const confirmButton = $("confirmPurchase");
+
+    if (panel) panel.classList.add("is-celebrating");
+    if (confirmButton) {
+        confirmButton.disabled = true;
+        confirmButton.textContent = "در حال ثبت خرید...";
+    }
+
+    createConfetti();
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    purchaseAnimationTimer = window.setTimeout(finishPurchaseAnimation, reducedMotion ? 300 : 2800);
+}
+
+function finishPurchaseAnimation() {
+    if (purchaseAnimationTimer) clearTimeout(purchaseAnimationTimer);
+    purchaseAnimationTimer = null;
+    sceneIsAnimating = false;
+    purchaseCompleted = true;
+
+    const panel = $("rugScenePanel");
+    if (panel) {
+        panel.classList.remove("is-celebrating");
+        panel.classList.add("is-complete");
+    }
+
+    const confirmButton = $("confirmPurchase");
+    if (confirmButton) {
+        confirmButton.disabled = true;
+        confirmButton.textContent = "خرید تأیید شد ✓";
+    }
+
+    const success = $("sceneSuccess");
+    if (success) {
+        success.textContent = "خریدت مبارک! خانه‌ات با انتخاب‌های مِهر آماده‌تر شد.";
+        success.hidden = false;
+    }
+}
+
+function resetPurchaseScene() {
+    if (purchaseAnimationTimer) clearTimeout(purchaseAnimationTimer);
+    purchaseAnimationTimer = null;
+    sceneIsAnimating = false;
+    purchaseCompleted = false;
+
+    const panel = $("rugScenePanel");
+    if (panel) panel.classList.remove("is-celebrating", "is-complete");
+
+    renderPurchaseScene();
+}
+
+function moveSceneToResponsiveLocation() {
+    const panel = $("rugScenePanel");
+    const mobileMount = $("mobileSceneMount");
+    const desktopAside = $("stickyBudgetPanel");
+
+    if (!panel || !mobileMount || !desktopAside) return;
+
+    if (window.matchMedia("(max-width: 760px)").matches) {
+        if (panel.parentElement !== mobileMount) mobileMount.appendChild(panel);
+    } else if (panel.parentElement !== desktopAside) {
+        desktopAside.appendChild(panel);
+    }
+}
+
+$("confirmPurchase").addEventListener("click", startPurchaseCelebration);
+window.addEventListener("resize", moveSceneToResponsiveLocation, { passive: true });
