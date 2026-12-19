@@ -575,3 +575,108 @@ html { scrollbar-color: #9fb8c0 var(--ground); scrollbar-width: thin; }
     .method-options, .setting-fields { grid-template-columns: 1fr; }
     .priority-options { grid-template-columns: 1fr; }
 }
+/* اندازه تصاویر محصولات */
+.product-card .image-wrap,
+.comparison-card .image-wrap {
+    height: 190px;
+    padding: 10px;
+}
+
+.product-card .product-image,
+.comparison-card .product-image,
+.detail-visual .product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* تصویر در پنجره جزئیات محصول */
+.detail-visual > .image-wrap {
+    height: 280px;
+    padding: 12px;
+}
+
+@media (max-width: 600px) {
+    .product-card .image-wrap,
+    .comparison-card .image-wrap {
+        height: 155px;
+        padding: 6px;
+    }
+
+    .detail-visual > .image-wrap {
+        height: 210px;
+    }
+}
+.category-quick-links button {
+    font-size: 1.15rem;
+    padding: 10px 16px;
+}
+
+.category-option > span {
+    font-size: 1.15rem;
+}
+
+.product-icon {
+    font-size: 3.8rem;
+}
+
+/* =====================================
+   بزرگ کردن آیکون‌های دسته‌بندی مِهر
+   ===================================== */
+
+/* آیکون دسته‌بندی‌ها در منوی سریع */
+.category-quick-links a .category-emoji-3d,
+.products-dropdown a .category-emoji-3d {
+    width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px !important;
+    padding: 2px !important;
+    border-radius: 12px;
+}
+
+/* آیکون دسته‌بندی‌ها در بخش تنظیمات */
+.category-options .category-icon-3d {
+    width: 58px !important;
+    height: 58px !important;
+    flex: 0 0 58px !important;
+    padding: 2px !important;
+}
+
+/* آیکون کنار عنوان دسته‌بندی */
+.category-setting-title .category-emoji-3d {
+    width: 58px !important;
+    height: 58px !important;
+    flex: 0 0 58px !important;
+}
+
+/* آیکون عنوان محصولات و مقایسه */
+.catalog-category-heading h3 .category-emoji-3d,
+.comparison-group > h3 .category-emoji-3d {
+    width: 45px !important;
+    height: 45px !important;
+    flex: 0 0 45px !important;
+}
+
+/* بزرگ شدن خود تصویر SVG */
+.category-emoji-3d svg,
+.category-icon-3d svg {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* اندازه مناسب در موبایل */
+@media (max-width: 760px) {
+    .category-options .category-icon-3d {
+        width: 48px !important;
+        height: 48px !important;
+        flex: 0 0 48px !important;
+    }
+
+    .category-quick-links a .category-emoji-3d,
+    .products-dropdown a .category-emoji-3d {
+        width: 36px !important;
+        height: 36px !important;
+        flex: 0 0 36px !important;
+    }
+}

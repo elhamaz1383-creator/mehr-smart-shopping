@@ -1807,5 +1807,20 @@ function moveSceneToResponsiveLocation() {
     }
 }
 
-$("confirmPurchase").addEventListener("click", startPurchaseCelebration);
-window.addEventListener("resize", moveSceneToResponsiveLocation, { passive: true });
+/*$("confirmPurchase").addEventListener("click", startPurchaseCelebration);
+window.addEventListener("resize", moveSceneToResponsiveLocation, { passive: true });*/
+const confirmPurchaseButton = $("confirmPurchase");
+const skipCelebrationButton = $("skipCelebration");
+
+if (confirmPurchaseButton) {
+    confirmPurchaseButton.addEventListener(
+        "click",
+        startPurchaseCelebration
+    );
+}
+
+if (skipCelebrationButton) {
+    skipCelebrationButton.addEventListener("click", () => {
+        finishPurchaseAnimation(true);
+    });
+}

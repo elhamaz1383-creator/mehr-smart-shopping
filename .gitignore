@@ -1,6 +1,33 @@
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
-*.py[cod]
+*.pyc
+
+# Local database
 *.db
-instance/
+*.sqlite
+*.sqlite3
+
+# Google Sheets URL
+price_url.txt
+
+# Cached prices
+prices_cache.csv
+
+# Environment variables
 .env
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+# Backup files
+*.backup-*.json
+
+# Local price connection
+price_url.txt
+prices_cache.csv
