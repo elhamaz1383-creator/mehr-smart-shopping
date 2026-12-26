@@ -50,7 +50,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -81,7 +81,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -112,7 +112,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -143,7 +143,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -174,7 +174,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -231,7 +231,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -286,7 +286,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -312,7 +312,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -345,7 +345,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -407,7 +407,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -438,7 +438,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -469,7 +469,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -500,7 +500,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -531,7 +531,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -593,7 +593,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -624,7 +624,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -655,7 +655,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -686,7 +686,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -717,7 +717,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -779,7 +779,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -810,7 +810,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -841,7 +841,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -872,7 +872,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -903,7 +903,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -965,7 +965,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -996,7 +996,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1027,7 +1027,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1058,7 +1058,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 7,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1089,7 +1089,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1121,7 +1121,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1153,7 +1153,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1185,7 +1185,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1217,7 +1217,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1249,7 +1249,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1281,7 +1281,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1313,7 +1313,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1345,7 +1345,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1377,7 +1377,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1409,7 +1409,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1441,7 +1441,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1473,7 +1473,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1505,7 +1505,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1537,7 +1537,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1569,7 +1569,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1601,7 +1601,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1633,7 +1633,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1665,7 +1665,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1697,7 +1697,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1729,7 +1729,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
@@ -1761,7 +1761,7 @@
     "energyEfficiencyScore": 8,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A+",
+    "energyClass": "+A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1793,7 +1793,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 8,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 4,
     "specifications": {
@@ -1825,7 +1825,7 @@
     "energyEfficiencyScore": 9,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A++",
+    "energyClass": "++A",
     "qualityStars": 4,
     "valueStars": 3,
     "specifications": {
@@ -1857,7 +1857,7 @@
     "energyEfficiencyScore": 10,
     "valueScore": 6,
     "isDemo": true,
-    "energyClass": "A+++",
+    "energyClass": "+++A",
     "qualityStars": 5,
     "valueStars": 3,
     "specifications": {
