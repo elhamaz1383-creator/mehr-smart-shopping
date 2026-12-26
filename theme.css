@@ -680,3 +680,100 @@ html { scrollbar-color: #9fb8c0 var(--ground); scrollbar-width: thin; }
         flex: 0 0 36px !important;
     }
 }
+/* نمایش کامل عکس در پنجره جزئیات محصول */
+.details-content .detail-visual > .image-wrap {
+    width: 100%;
+    max-width: none;
+    height: clamp(240px, 40vw, 400px);
+    box-sizing: border-box;
+    padding: 12px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.details-content .detail-visual .product-image {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* =========================================
+   Category Price Range Guide
+========================================= */
+
+.category-price-guide {
+    background: linear-gradient(135deg, #f0f9f6, #e8f4ef);
+    border: 1px solid #c6e4d7;
+    border-radius: 16px;
+    padding: 16px;
+    direction: rtl;
+    margin-bottom: 8px;
+}
+
+.price-guide-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #24634d;
+    margin-bottom: 14px;
+}
+
+.price-guide-range {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.price-guide-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    text-align: center;
+}
+
+.price-guide-label {
+    font-size: 12px;
+    color: #65756e;
+}
+
+.price-guide-low {
+    font-size: 16px;
+    font-weight: 800;
+    color: #16804a;
+}
+
+.price-guide-high {
+    font-size: 16px;
+    font-weight: 800;
+    color: #b45309;
+}
+
+.price-guide-divider {
+    width: 1px;
+    height: 40px;
+    background: #c6d9d0;
+}
+
+.price-guide-note {
+    display: block;
+    font-size: 11px;
+    line-height: 1.8;
+    color: #68776f;
+    margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+    .category-price-guide {
+        padding: 12px;
+    }
+
+    .price-guide-low,
+    .price-guide-high {
+        font-size: 13px;
+    }
+}
