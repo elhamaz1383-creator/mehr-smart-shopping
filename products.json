@@ -6,7 +6,7 @@
     "model": "SN6-1193SS",
     "category": "یخچال",
     "price": 50000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/snowa1.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -37,7 +37,7 @@
     "model": "SN6-1200W",
     "category": "یخچال",
     "price": 58000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/snowa2.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
     "pros": [
       "امکانات بیشتر از مدل پایه",
@@ -68,7 +68,7 @@
     "model": "XRF-680S",
     "category": "یخچال",
     "price": 65000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/x1.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
     "pros": [
       "تعادل قیمت و امکانات",
@@ -99,7 +99,7 @@
     "model": "XRF-720B",
     "category": "یخچال",
     "price": 72000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/x2.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -130,7 +130,7 @@
     "model": "DW-610S",
     "category": "یخچال",
     "price": 80000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/dev1.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
     "pros": [
       "کیفیت ساخت بالا",
@@ -161,7 +161,7 @@
     "model": "DW-680X",
     "category": "یخچال",
     "price": 88000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/dev2.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -192,7 +192,7 @@
     "model": "SWM-843",
     "category": "لباسشویی",
     "price": 25000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/snowa3.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -223,7 +223,7 @@
     "model": "SWM-A81W",
     "category": "لباسشویی",
     "price": 104995000,
-     "image": "images/products/1682927341.jpg",
+     "image": "images_preview/snowa4.jpg",
     "description": "ماشین لباسشویی اسنوا مدل SWM-A81W، ظرفیت ۸ کیلوگرم.",
     "pros": [],
     "cons": [],
@@ -249,7 +249,7 @@
     "model": "TF84-AWBL",
     "category": "لباسشویی",
     "price": 96300000,
-     "image": "images/products/1682927341.jpg",
+     "image": "images_preview/x3.jpg",
     "description": "ماشین لباسشویی ایکس‌ویژن مدل TF84-AWBL، ظرفیت ۸ کیلوگرم.",
     "pros": [],
     "cons": [],
@@ -273,7 +273,7 @@
     "model": "XQW-914",
     "category": "لباسشویی",
     "price": 40000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/x4.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -304,7 +304,7 @@
     "model": "LM-840S",
     "category": "لباسشویی",
     "price": 124130000,
-     "image": "images/products/1682927341.jpg",
+     "image": "images_preview/dev3.jpg",
     "description": "ماشین لباسشویی دوو مدل LM-840S، ظرفیت ۸ کیلوگرم.",
     "pros": [],
     "cons": [],
@@ -332,7 +332,7 @@
     "model": "DW-9140",
     "category": "لباسشویی",
     "price": 52000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/dev4.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -363,7 +363,7 @@
     "model": "SGC-510",
     "category": "اجاق گاز",
     "price": 12000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/snowa5.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -394,7 +394,7 @@
     "model": "SGC-520",
     "category": "اجاق گاز",
     "price": 15000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/snowa6.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
     "pros": [
       "امکانات بیشتر از مدل پایه",
@@ -425,7 +425,7 @@
     "model": "XGC-510",
     "category": "اجاق گاز",
     "price": 18000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/x5.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
     "pros": [
       "تعادل قیمت و امکانات",
@@ -456,7 +456,7 @@
     "model": "XGC-520",
     "category": "اجاق گاز",
     "price": 22000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -487,7 +487,7 @@
     "model": "DGC-510",
     "category": "اجاق گاز",
     "price": 25000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/dev5.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
     "pros": [
       "کیفیت ساخت بالا",
@@ -518,7 +518,7 @@
     "model": "DGC-520",
     "category": "اجاق گاز",
     "price": 29000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/dev6.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -549,7 +549,7 @@
     "model": "SVC-2200",
     "category": "جاروبرقی",
     "price": 8000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/snowa8.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -580,7 +580,7 @@
     "model": "SVC-2400",
     "category": "جاروبرقی",
     "price": 10000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/snowa9.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
     "pros": [
       "امکانات بیشتر از مدل پایه",
@@ -611,7 +611,7 @@
     "model": "XVC-2000",
     "category": "جاروبرقی",
     "price": 12000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/x6.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
     "pros": [
       "تعادل قیمت و امکانات",
@@ -642,7 +642,7 @@
     "model": "XVC-2200",
     "category": "جاروبرقی",
     "price": 14000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/x7.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -673,7 +673,7 @@
     "model": "DVC-2400",
     "category": "جاروبرقی",
     "price": 17000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/dev7.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
     "pros": [
       "کیفیت ساخت بالا",
@@ -704,7 +704,7 @@
     "model": "DVC-2600",
     "category": "جاروبرقی",
     "price": 20000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/dev8.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -735,7 +735,7 @@
     "model": "SDW-1460",
     "category": "ظرفشویی",
     "price": 22000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/snowa11.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -766,7 +766,7 @@
     "model": "SDW-1465",
     "category": "ظرفشویی",
     "price": 26000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/snowa12.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
     "pros": [
       "امکانات بیشتر از مدل پایه",
@@ -797,7 +797,7 @@
     "model": "XDW-1460",
     "category": "ظرفشویی",
     "price": 30000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/x9.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
     "pros": [
       "تعادل قیمت و امکانات",
@@ -828,7 +828,7 @@
     "model": "XDW-1465",
     "category": "ظرفشویی",
     "price": 34000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/x10.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -859,7 +859,7 @@
     "model": "DDW-1460",
     "category": "ظرفشویی",
     "price": 40000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/dev10.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
     "pros": [
       "کیفیت ساخت بالا",
@@ -890,7 +890,7 @@
     "model": "DDW-1465",
     "category": "ظرفشویی",
     "price": 45000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/dev11.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -921,7 +921,7 @@
     "model": "SMO-28L",
     "category": "مایکروویو",
     "price": 7000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/snowa13.jpg",
     "description": "مدل اقتصادی با امکانات پایه برای استفاده روزمره.",
     "pros": [
       "قیمت مناسب",
@@ -952,7 +952,7 @@
     "model": "SMO-30L",
     "category": "مایکروویو",
     "price": 9000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/snowa14.jpg",
     "description": "مدل اقتصادی ارتقایافته با امکانات بیشتر.",
     "pros": [
       "امکانات بیشتر از مدل پایه",
@@ -983,7 +983,7 @@
     "model": "XMO-30L",
     "category": "مایکروویو",
     "price": 11000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/x12.jpg",
     "description": "مدل میان‌رده با تعادل میان امکانات، کیفیت و قیمت.",
     "pros": [
       "تعادل قیمت و امکانات",
@@ -1014,7 +1014,7 @@
     "model": "XMO-34L",
     "category": "مایکروویو",
     "price": 13000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/x13.jpg",
     "description": "مدل میان‌رده با امکانات و ظرفیت تکمیلی.",
     "pros": [
       "امکانات بیشتر",
@@ -1045,7 +1045,7 @@
     "model": "DMO-30L",
     "category": "مایکروویو",
     "price": 16000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/dev13.jpg",
     "description": "مدل پیشرفته با کیفیت ساخت بالاتر.",
     "pros": [
       "کیفیت ساخت بالا",
@@ -1076,7 +1076,7 @@
     "model": "DMO-34L",
     "category": "مایکروویو",
     "price": 19000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/dev14.jpg",
     "description": "مدل سطح بالا با امکانات گسترده.",
     "pros": [
       "امکانات گسترده",
@@ -1107,7 +1107,7 @@
     "model": "SN-RF620",
     "category": "یخچال",
     "price": 63000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1139,7 +1139,7 @@
     "model": "XRF-650W",
     "category": "یخچال",
     "price": 75000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/x1.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1171,7 +1171,7 @@
     "model": "DW-RF700",
     "category": "یخچال",
     "price": 88000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/x2.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1203,7 +1203,7 @@
     "model": "SN-RF730",
     "category": "یخچال",
     "price": 103000000,
-    "image": "images/products/Snowa-SN6-1193SS-Twin-Freezer-Refrigerator-1-www.entekhabclick.com_.jpg",
+    "image": "images_preview/dev1.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1235,7 +1235,7 @@
     "model": "SWM-1014",
     "category": "لباسشویی",
     "price": 32000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/snowa3.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1267,7 +1267,7 @@
     "model": "XQW-1012",
     "category": "لباسشویی",
     "price": 40000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/x3.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1299,7 +1299,7 @@
     "model": "DW-1012",
     "category": "لباسشویی",
     "price": 49000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/x4.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1331,7 +1331,7 @@
     "model": "SWM-1214",
     "category": "لباسشویی",
     "price": 58000000,
-    "image": "images/products/1682927341.jpg",
+    "image": "images_preview/dev3.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1395,7 +1395,7 @@
     "model": "XGC-530",
     "category": "اجاق گاز",
     "price": 21000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/snowa7.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1427,7 +1427,7 @@
     "model": "DGC-530",
     "category": "اجاق گاز",
     "price": 27000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/snowa5.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1459,7 +1459,7 @@
     "model": "SGC-540",
     "category": "اجاق گاز",
     "price": 32000000,
-    "image": "images/products/2a6f0360eb98bf3682ed228948925c1d41ab5e04_1690456447.jpg",
+    "image": "images_preview/dev5.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1491,7 +1491,7 @@
     "model": "SVC-2600",
     "category": "جاروبرقی",
     "price": 11000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/snowa10.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1523,7 +1523,7 @@
     "model": "XVC-2500",
     "category": "جاروبرقی",
     "price": 14000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/x8.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1555,7 +1555,7 @@
     "model": "DVC-2800",
     "category": "جاروبرقی",
     "price": 17000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/x7.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1587,7 +1587,7 @@
     "model": "SVC-3000",
     "category": "جاروبرقی",
     "price": 22000000,
-    "image": "images/products/716442dfe36cad3b97e8e302916461fbf931b69b_1752660003.jpg",
+    "image": "images_preview/dev9.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1619,7 +1619,7 @@
     "model": "SDW-1560",
     "category": "ظرفشویی",
     "price": 28000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/MI_zDqVgijC0kyBa-1.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1651,7 +1651,7 @@
     "model": "XDW-1560",
     "category": "ظرفشویی",
     "price": 35000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/x11.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1683,7 +1683,7 @@
     "model": "DDW-1560",
     "category": "ظرفشویی",
     "price": 41000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/x9.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1715,7 +1715,7 @@
     "model": "SDW-1660",
     "category": "ظرفشویی",
     "price": 52000000,
-    "image": "images/products/MI_zDqVgijC0kyBa-1.jpg",
+    "image": "images_preview/dev12.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1747,7 +1747,7 @@
     "model": "SMO-34L",
     "category": "مایکروویو",
     "price": 10000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/snowa15.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1811,7 +1811,7 @@
     "model": "DMO-38L",
     "category": "مایکروویو",
     "price": 16000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/x13.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
@@ -1843,7 +1843,7 @@
     "model": "SMO-40L",
     "category": "مایکروویو",
     "price": 21000000,
-    "image": "images/products/96bdf91927d4736d3beea64c6be3e94040ece8ff_1621788611.jpg",
+    "image": "images_preview/dev15.jpg",
     "description": "نمونه نمایشی با ترکیبی متفاوت از ظرفیت، امکانات و سطح قیمت؛ مشخصات برای نمایش قابلیت مقایسه درج شده‌اند.",
     "pros": [
       "ترکیب امکانات متناسب با این رده",
